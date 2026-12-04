@@ -8,7 +8,7 @@ import { Client, StreamableHTTPClientTransport } from "@modelcontextprotocol/cli
  * public request would; the handler validates Host, so add one.
  */
 export async function connect(): Promise<{ client: Client; close: () => Promise<void> }> {
-  const client = new Client({ name: "recruiting-ats-test", version: "0.1.0" });
+  const client = new Client({ name: "stockroom-app-test", version: "0.1.0" });
   const transport = new StreamableHTTPClientTransport(new URL("http://localhost/mcp"), {
     fetch: (input, init) => {
       const request = new Request(input, init);

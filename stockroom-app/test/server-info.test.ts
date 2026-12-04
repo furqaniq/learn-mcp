@@ -9,7 +9,7 @@ describe("get_server_info tool", () => {
 
       expect(result.isError).toBeFalsy();
       expect(result.structuredContent).toEqual({
-        service: "recruiting-ats",
+        service: "stockroom",
         version: "0.1.0",
         capabilities: ["tools"],
       });

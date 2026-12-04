@@ -1,6 +1,6 @@
-# Recruiting ATS MCP Server — Notes
+# Stockroom MCP Server — Notes
 
-Live MCP endpoint: **`https://recruiting-ats.furqaniq.workers.dev/mcp`**
+Live MCP endpoint: **`https://stockroom-app.furqaniq.workers.dev/mcp`**
 
 ## What this is
 
@@ -9,10 +9,10 @@ Streamable HTTP at `/mcp`. Two tools are registered:
 
 | Tool | Input | Output |
 | --- | --- | --- |
-| `ping` | none | `{ ok: true, service: "recruiting-ats", time }` |
+| `ping` | none | `{ ok: true, service: "stockroom", time }` |
 | `get_server_info` | none | `{ service, version, capabilities }` |
 
-There is no auth, database, or recruiting domain logic yet. Those arrive in
+There is no auth, database, or sales domain logic yet. Those arrive in
 later issues.
 
 ## Layout
@@ -29,7 +29,7 @@ later issues.
 ## Local commands
 
 ```bash
-cd recruiting-ats
+cd stockroom-app
 npm install
 npm run typecheck   # wrangler types && tsc (noEmit)
 npm test            # Vitest inside the Workers runtime
@@ -83,7 +83,7 @@ both the preflight and a browser-origin `tools/call`.
 
 1. **Authenticate and deploy** (needs a Cloudflare account):
    ```bash
-   cd recruiting-ats
+   cd stockroom-app
    npx wrangler login
    npm run deploy
    ```
@@ -93,11 +93,11 @@ both the preflight and a browser-origin `tools/call`.
    then call `ping` and `get_server_info`.
 3. **Add the connector in Claude** (Customize → Connectors) using the deployed
    `/mcp` URL, and ask a prompt that should call `ping`
-   (for example: "Ping the recruiting ATS server and tell me what it returns").
+   (for example: "Ping the Stockroom server and tell me what it returns").
 4. **Add a custom MCP server in ChatGPT** with the same URL and run the same
    prompt.
 5. **Capture screenshots** of the tool call in each client as
-   `recruiting-ats/claude.png` and `recruiting-ats/chatgpt.png` (crop out
+   `stockroom-app/claude.png` and `stockroom-app/chatgpt.png` (crop out
    anything private).
 
 Do not commit `.dev.vars`, tokens, or account IDs.

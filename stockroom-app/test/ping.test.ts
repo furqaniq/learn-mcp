@@ -13,7 +13,7 @@ describe("ping tool", () => {
       expect(result.isError).toBeFalsy();
       expect(payload).toMatchObject({
         ok: true,
-        service: "recruiting-ats",
+        service: "stockroom",
         time: expect.any(String),
       });
       expect(Number.isNaN(Date.parse(payload?.time ?? ""))).toBe(false);

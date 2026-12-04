@@ -2,7 +2,7 @@ import { McpServer } from "@modelcontextprotocol/server";
 import { z } from "zod";
 
 /** Public service identity, reused by the tools and by server discovery. */
-export const SERVICE_NAME = "recruiting-ats";
+export const SERVICE_NAME = "stockroom";
 export const SERVER_VERSION = "0.1.0";
 
 /** Capabilities this Worker currently exposes to MCP clients. */
@@ -26,7 +26,7 @@ export function createServer(): McpServer {
     {
       title: "Ping",
       description:
-        "Check that the recruiting-ats MCP server is reachable. Returns ok, the service name and the current UTC time. Use it to verify connectivity before calling any recruiting tool.",
+        "Check that the stockroom MCP server is reachable. Returns ok, the service name and the current UTC time. Use it to verify connectivity before calling any sales tool.",
       inputSchema: z.object({}),
       outputSchema: z.object({
         ok: z.literal(true),
@@ -54,7 +54,7 @@ export function createServer(): McpServer {
     {
       title: "Get server info",
       description:
-        "Describe this recruiting-ats MCP server: its service name, version and the capabilities it currently exposes. Use it to confirm which ATS features are available before starting a recruiting workflow.",
+        "Describe this stockroom MCP server: its service name, version and the capabilities it currently exposes. Use it to confirm which Stockroom features are available before starting a sales workflow.",
       inputSchema: z.object({}),
       outputSchema: z.object({
         service: z.literal(SERVICE_NAME),

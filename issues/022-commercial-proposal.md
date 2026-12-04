@@ -2,16 +2,16 @@
 
 ## Parent PRD
 
-`Recruiting ATS MCP App — Issue Tracker (22 Issues).md` (Issue 22)
+[`README.md`](../README.md#your-client-stockroom) and [`step-21-capstone-mcp-app/README.md`](../step-21-capstone-mcp-app/README.md). This is the hackathon's commercial deliverable, not a course step.
 
 **Milestone:** 6 — A product · **Type:** HITL · **Estimate:** 4–6 hrs
 **Labels:** `capstone`, `business`
-**App path:** `recruiting-ats/`
+**App path:** `stockroom-app/`
 **Maps to:** none — hackathon-specific deliverable; not `step-22-know-the-exam`
 
 ## User story
 
-As a non-technical agency owner, I can read one page and decide whether this product is worth buying, without needing a demo or a sales call.
+As a non-technical owner of a small distributorship or retail chain, I can read one page and decide whether Stockroom's sales assistant and inventory app are worth buying, without needing a demo or a sales call.
 
 ## What to build
 
@@ -19,11 +19,11 @@ Write a one-page commercial proposal grounded in the deployed product.
 
 ### Required sections
 
-1. **Target customer** — a believable segment, for example a 10–30 person recruiting agency or a startup hiring team, with the pain they have today.
-2. **Problem** — what hiring work costs them in time, tools, and missed candidates.
-3. **Solution** — what the ATS does inside Claude/ChatGPT, with the two or three workflows that matter most.
+1. **Target customer** — a believable segment, for example a 10–30 person distributor or a small retail chain, with the pain they have today.
+2. **Problem** — what stock and sales work costs them in time, tools, and missed sales.
+3. **Solution** — what Stockroom does inside Claude/ChatGPT, with the two or three workflows that matter most.
 4. **Why MCP/Claude-native** — why an in-chat, generative-UI app beats another dashboard, without overclaiming.
-5. **Pricing** — plans and a concrete price (for example per active job or per seat), with what each plan includes.
+5. **Pricing** — plans and a concrete price (for example per company or per active user), with what each plan includes.
 6. **ROI case** — a simple before/after calculation a non-technical reader can follow.
 7. **Cost to serve** — rough monthly Cloudflare, Neon, Workers AI, and Stripe costs at the target customer's scale, with assumptions stated.
 8. **Ask / next step** — trial, pilot, or contact.
@@ -48,14 +48,14 @@ Use real numbers from the deployed app and provider pricing pages; label every e
 
 ## Deliverables
 
-- `recruiting-ats/PROPOSAL.md` (or `docs/commercial-proposal.md`)
+- `stockroom-app/PROPOSAL.md` (or `docs/commercial-proposal.md`)
 - A pricing/limits table matching the implementation
 - Cost-to-serve worksheet with assumptions
 
 ## Blocked by
 
-`issues/021-capstone-integration.md`
+`issues/021-capstone-stockroom-inventory.md`
 
 ## User stories addressed
 
-- PRD Issue 22 — Commercial Proposal
+- Hackathon commercial proposal — Stockroom

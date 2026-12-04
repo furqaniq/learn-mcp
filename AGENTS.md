@@ -2,56 +2,61 @@
 
 ## What this repo is
 
-Greenfield build of a **Recruiting/ATS remote MCP app** on Cloudflare Workers. There is no application code, package manifest, or test setup yet — only the spec:
+Fork of [panaversity/learn-mcp](https://github.com/panaversity/learn-mcp) for Pakistan's FDE hackathon. Build **Stockroom** — a fictional startup selling AI-native back-office software to small distributors and retailers — across steps 01–21.
 
-- `Recruiting ATS MCP App — Issue Tracker (22 Issues).md` — the authoritative backlog. Issues 1–21 map 1:1 to the steps in [panaversity/learn-mcp](https://github.com/panaversity/learn-mcp); issue 22 is the commercial proposal.
+- **Steps 1–20** build Stockroom's **sales assistant**: account notes, each customer's sales data on Neon, search by meaning, widgets, skills, state, queues, workflows, events, security, tests, deployment, dashboard, billing.
+- **Step 21** is the capstone: **Stockroom Inventory**, an inventory and purchasing app.
+- **Issue 22** is the commercial proposal, not a course step.
 
-Treat that file as the source of truth for scope. Read the linked course step before implementing an issue.
+Authoritative specs: `README.md` (Stockroom's client brief), each `step-XX-.../README.md`, and the detailed backlog in `issues/001`–`issues/022`.
 
-## Current state / first move
+## Current state / layout
 
-- No `package.json`, `wrangler.toml`/`wrangler.jsonc`, lockfile, CI, or tests exist. Do not assume npm scripts or a dev server are present.
-- Not a git repository yet; there is no history to inspect.
-- The first implementation task is issue 1: scaffold the Workers MCP server with `createMcpHandler`, add a trivial tool, deploy, verify in Claude Desktop.
-- When you add tooling, record the real commands in this file; don't guess them.
+- App code lives in **`stockroom-app/`** — a TypeScript Cloudflare Worker serving `/mcp`.
+- Working git branch: `recruiting-ats` (kept for history); `main` mirrors the upstream course repo.
+- Issues 001–021 map 1:1 to `step-01`–`step-21`. **Issue 022 is not `step-22`** — `step-22` is exam preparation.
+- Never edit a `step-XX-.../README.md`; those belong to the bootcamp.
+- The old Recruiting/ATS tracker is archived at `docs/archive/recruiting-ats-issue-tracker.md`; do not use it as the current spec.
 
-## Architecture (target)
+## Stack
 
 | Concern | Choice |
 | --- | --- |
-| Runtime / deploy | Cloudflare Workers, `wrangler` |
-| MCP server | `createMcpHandler` (remote MCP) |
-| Auth / tenants | Better Auth on D1; tenant = **agency** |
-| Relational data | Neon Postgres via Hyperdrive; pgvector for semantic search |
-| Embeddings | Workers AI, `bge-m3` |
-| Ephemeral/cache | Workers KV early (issue 2), Durable Objects for per-user drafts |
-| Async | Cloudflare Queues (bulk import), Workflows (hiring pipeline) |
+| Runtime / deploy | Cloudflare Workers, Wrangler |
+| MCP server | stateless `createMcpHandler` (`agents/mcp/server`), MCP SDK v2 |
+| Auth / tenants | Better Auth on D1; tenant = **company** |
+| Business data | Neon Postgres via Hyperdrive, forced row-level security |
+| Search by meaning | pgvector + Workers AI `bge-m3` (1,024 dims) |
+| Notes / cache | Workers KV |
+| Per-user state | Durable Objects |
+| Background work | Cloudflare Queues |
+| Durable jobs | Cloudflare Workflows |
+| UI | MCP Apps widgets (React, `@modelcontextprotocol/ext-apps`) |
 | Billing | Stripe test mode |
-| UI | MCP Apps widgets returned from tools |
 
 ## Non-negotiables
 
-- **Multi-tenancy:** `agency_id` must flow through every tool call, query, and widget data path. Forced RLS must block cross-tenant reads even if a query forgets the filter, and there must be an isolation test proving Agency A cannot see Agency B's data.
-- **Roles:** `recruiter`, `hiring_manager`, `admin`. Enforce least privilege per tool (e.g. hiring managers cannot delete candidates).
-- **Untrusted input:** resumes and cover letters are hostile input — defend against prompt injection before passing text to the model.
-- **Domain:** candidates, jobs, applications, interviews, agencies. Hiring pipeline stages are screen → interview → offer.
-- **Citations/abstention:** semantic search answers must cite source resume fields or abstain when there is no good match.
+- **Multi-tenancy:** `company_id` must flow through every query, KV key, Durable Object name, queue message, Workflow parameter, task, and event. Forced RLS must block cross-company reads even if a query forgets the filter, and a cross-tenant test must prove it.
+- **Roles:** `member`/`staff`, `manager`, `admin`. Enforce least privilege per tool; managers approve purchases, admins manage the company.
+- **Untrusted input:** imported customer/product names, supplier terms, and order notes are hostile input. Defend against prompt injection and never let them choose a tool or cause a write.
+- **Domain:** steps 1–20 use customers, categories, products, orders, and order_items. The capstone uses products, stock movements, suppliers, and purchase orders, normalized to 3NF.
+- **Retrieval:** policy/product answers cite the document and line, or abstain when the match is weak.
+- **Extensions:** Skills, Tasks, Events, and MCP Apps must keep a working plain-tool fallback.
 
-## Build order
+## Commands
 
-Follow issue numbers; dependencies are declared per issue. Milestones:
+```bash
+cd stockroom-app
+npm test
+npm run typecheck   # wrangler types && tsc
+npm run dev         # http://localhost:8787/mcp
+npm run deploy
+```
 
-1. Remote MCP server (1–4)
-2. Multi-tenant data & retrieval (5–8)
-3. Screens and skills (9–10)
-4. State and long work (11–15)
-5. Production hardening (16–18)
-6. Product (19–22)
+No lint/format command is configured yet; issue 017 owns CI/evals/observability.
 
-Issue 16 (security) is revisited after later issues. Issue 21 is the integration/capstone; issue 22 is a one-page commercial proposal.
+## Verification
 
-## Verification expectations
-
-- Issue 17 requires Workers-runtime tests, a tool-selection eval set, and logging/tracing in CI.
-- Issue 18 requires a production deploy exercised in claude.ai, Claude Desktop, and ChatGPT developer mode.
-- Prefer a targeted test/typecheck for the area you touched, then the full suite once it exists.
+- Run the full suite plus typecheck before calling an issue done.
+- Deploy and verify in claude.ai, Claude Desktop, and ChatGPT for client-facing issues.
+- Do not commit secrets, `.dev.vars`, `.wrangler/`, or real customer data.

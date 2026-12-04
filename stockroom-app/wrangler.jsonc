@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "recruiting-ats",
+  "name": "stockroom-app",
   "main": "src/index.ts",
   "compatibility_date": "2026-12-04",
   "observability": {

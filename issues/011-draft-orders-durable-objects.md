@@ -2,42 +2,42 @@
 
 ## Parent PRD
 
-`Recruiting ATS MCP App — Issue Tracker (22 Issues).md` (Issue 11)
+[`README.md`](../README.md#your-client-stockroom) — Stockroom's client brief — and [`step-11-durable-objects/README.md`](../step-11-durable-objects/README.md).
 
 **Milestone:** 4 — State and long work · **Type:** AFK · **Estimate:** 5–6 hrs
 **Labels:** `milestone-4`, `advanced`, `state`
-**App path:** `recruiting-ats/`
+**App path:** `stockroom-app/`
 **Maps to:** `step-11-durable-objects` (course step 11)
 
 ## User story
 
-As a recruiter, I can build an application over several chat turns, review it, and submit it once, without duplicate rapid submissions.
+As a sales rep, I can build an order over several chat turns, review it, and submit it once, without duplicate rapid submissions.
 
 ## What to build
 
-Add a `UserState` Durable Object, one per agency + user, holding a draft application and a rate-limit counter.
+Add a `UserState` Durable Object, one per company + user, holding a draft order and a rate-limit counter.
 
 ### Tools
 
-- `add_to_draft` — `{ candidate_id, job_id, source?, notes? }`; validates both records belong to the agency; merges into the draft.
+- `add_to_draft` — `{ customer_id, items: [{ product_id, quantity }], notes? }`; validates customer/products belong to the company; merges into the draft.
 - `view_draft` — returns the current draft and missing required fields.
 - `clear_draft` — deletes the draft.
-- `submit_draft` — validates, inserts the application transactionally, clears the draft, and returns the created application.
+- `submit_draft` — validates, creates the order transactionally through `create_order`, clears the draft, and returns the created order.
 - Every write tool checks the rate limit first (for example, 5 submissions per minute per user) and returns a structured `rate_limited` error with `retry_after_seconds`.
 
 ### State
 
-- DO name derived from `tenantObjectName("user-state", agencyId, userId)`.
+- DO name derived from `tenantObjectName("user-state", companyId, userId)`.
 - Draft survives across requests but not forever: an alarm clears drafts untouched for 24 hours.
 - No draft content is stored in KV or module scope.
 
 ## Acceptance criteria
 
 - [ ] A draft created in one call is visible in the next call for the same user.
-- [ ] Another user in the same agency cannot see the draft; a user in another agency cannot address the DO by guessing a name.
-- [ ] `submit_draft` creates exactly one application even under concurrent duplicate calls.
+- [ ] Another user in the same company cannot see the draft; a user in another company cannot address the DO by guessing a name.
+- [ ] `submit_draft` creates exactly one order even under concurrent duplicate calls.
 - [ ] The rate limit triggers at the documented threshold and does not block reads.
-- [ ] The alarm clears a stale draft and logs the cleanup without exposing personal data.
+- [ ] The alarm clears a stale draft and logs the cleanup without exposing customer data.
 - [ ] Tests use the Workers Vitest plugin's Durable Object support.
 
 ## Verification
@@ -60,4 +60,4 @@ Add a `UserState` Durable Object, one per agency + user, holding a draft applica
 
 ## User stories addressed
 
-- PRD Issue 11 — Per-User State with Durable Objects
+- Stockroom step 11 — Per-User State with Durable Objects

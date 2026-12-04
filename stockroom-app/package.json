@@ -1,8 +1,8 @@
 {
-  "name": "recruiting-ats",
+  "name": "stockroom-app",
   "version": "0.1.0",
   "private": true,
-  "description": "Recruiting ATS remote MCP server on Cloudflare Workers",
+  "description": "Stockroom sales assistant remote MCP server on Cloudflare Workers",
   "type": "module",
   "scripts": {
     "typecheck": "wrangler types && tsc",

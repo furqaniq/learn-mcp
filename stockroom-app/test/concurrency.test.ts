@@ -55,7 +55,7 @@ describe("stateless request handling", () => {
       expect(response.id).toBe(ids[index]);
       expect(response.result.structuredContent).toMatchObject({
         ok: true,
-        service: "recruiting-ats",
+        service: "stockroom",
       });
       expect(Number.isNaN(Date.parse(response.result.structuredContent.time))).toBe(false);
     }

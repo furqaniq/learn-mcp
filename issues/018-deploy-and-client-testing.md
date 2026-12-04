@@ -2,16 +2,16 @@
 
 ## Parent PRD
 
-`Recruiting ATS MCP App — Issue Tracker (22 Issues).md` (Issue 18)
+[`README.md`](../README.md#your-client-stockroom) — Stockroom's client brief — and [`step-18-deploy-and-test/README.md`](../step-18-deploy-and-test/README.md).
 
 **Milestone:** 5 — Production · **Type:** HITL · **Estimate:** 4–6 hrs
 **Labels:** `milestone-5`, `advanced`, `deployment`
-**App path:** `recruiting-ats/`
+**App path:** `stockroom-app/`
 **Maps to:** `step-18-deploy-and-test` (course step 18)
 
 ## User story
 
-As a prospect, I can use the ATS from claude.ai, Claude Desktop, and ChatGPT, and a failed release can be rolled back without losing data.
+As a prospect, I can use Stockroom's sales assistant from claude.ai, Claude Desktop, and ChatGPT, and a failed release can be rolled back without losing data.
 
 ## What to build
 
@@ -28,12 +28,12 @@ Stand up staging and production environments and prove the core flows in all thr
 
 Run the core flows in claude.ai, Claude Desktop, and ChatGPT developer mode:
 
-1. Sign in and confirm the agency/role.
-2. Search candidates and jobs.
-3. Create and submit an application.
-4. Schedule an interview.
-5. View the pipeline and move a stage.
-6. Trigger a long-running action and check status.
+1. Sign in and confirm the company/role.
+2. List, read, and create an account note.
+3. Create an order and see it in the orders table.
+4. Ask a sales-policy question and check the citation or abstention.
+5. Run the monthly sales review or dashboard.
+6. Start a sales report and check its status.
 
 Record screenshots and any client-specific behavior differences.
 
@@ -45,7 +45,7 @@ Record screenshots and any client-specific behavior differences.
 - [ ] A rollback of the Worker release is rehearsed and documented.
 - [ ] No secrets are committed; production secrets are set through Wrangler.
 - [ ] `RELEASE.md` is complete enough for another maintainer to deploy.
-- [ ] Client screenshots are stored in `recruiting-ats/deploy/`.
+- [ ] Client screenshots are stored in `stockroom-app/deploy/`.
 
 ## Verification
 
@@ -66,4 +66,4 @@ Record screenshots and any client-specific behavior differences.
 
 ## User stories addressed
 
-- PRD Issue 18 — Deploy and Test Across Clients
+- Stockroom step 18 — Deploy and Test Across Clients

@@ -2,16 +2,16 @@
 
 ## Parent PRD
 
-`Recruiting ATS MCP App — Issue Tracker (22 Issues).md` (Issue 20)
+[`README.md`](../README.md#your-client-stockroom) — Stockroom's client brief — and [`step-20-billing-and-distribution/README.md`](../step-20-billing-and-distribution/README.md).
 
 **Milestone:** 6 — A product · **Type:** HITL · **Estimate:** 8–10 hrs
 **Labels:** `milestone-6`, `advanced`, `billing`
-**App path:** `recruiting-ats/`
+**App path:** `stockroom-app/`
 **Maps to:** `step-20-billing-and-distribution` (course step 20)
 
 ## User story
 
-As an agency admin, I can see my plan and usage, upgrade through Stripe, and hit a clear limit instead of a surprise bill.
+As a company admin, I can see my plan and usage, upgrade through Stripe, and hit a clear limit instead of a surprise bill.
 
 ## What to build
 
@@ -19,9 +19,9 @@ Add Stripe test-mode billing and server-enforced plan limits.
 
 ### Data
 
-- `plans` — `id`, `name`, `price_monthly`, `limits` (for example, active jobs, candidate imports, tool calls per month).
-- `subscriptions` — `agency_id`, `plan_id`, `stripe_customer_id`, `stripe_subscription_id`, `status`, `current_period_end`.
-- `usage_counters` — per agency and period, or a Durable Object counter named from the agency ID.
+- `plans` — `id`, `name`, `price_monthly`, `limits` (for example, active customers, monthly orders, tool calls).
+- `subscriptions` — `company_id`, `plan_id`, `stripe_customer_id`, `stripe_subscription_id`, `status`, `current_period_end`.
+- `usage_counters` — per company and period, or a Durable Object counter named from the company ID.
 
 ### Billing
 
@@ -36,11 +36,11 @@ Add Stripe test-mode billing and server-enforced plan limits.
 
 ## Acceptance criteria
 
-- [ ] A test-mode Checkout completes and the webhook updates the agency's plan.
+- [ ] A test-mode Checkout completes and the webhook updates the company's plan.
 - [ ] A duplicate webhook delivery does not double-apply the change.
 - [ ] Exceeding a plan limit blocks the operation with a clear upgrade message; reads still work.
 - [ ] Cancelling/downgrading a subscription updates access at the documented boundary.
-- [ ] Usage is counted per agency, not globally.
+- [ ] Usage is counted per company, not globally.
 - [ ] `get_my_plan` and its widget show the same numbers.
 - [ ] `DISTRIBUTION.md` is complete enough to submit to both directories.
 - [ ] No Stripe secret or customer PII appears in logs or the repo.
@@ -50,7 +50,7 @@ Add Stripe test-mode billing and server-enforced plan limits.
 - Stripe CLI/test card checkout in test mode
 - Replay a webhook event
 - Hit each limit and confirm the error message
-- Cross-agency usage check
+- Cross-company usage check
 - `npm test` — webhook, limit, and tenant tests
 
 ## Deliverables
@@ -66,4 +66,4 @@ Add Stripe test-mode billing and server-enforced plan limits.
 
 ## User stories addressed
 
-- PRD Issue 20 — Billing and Distribution
+- Stockroom step 20 — Billing and Distribution
