@@ -7,6 +7,7 @@
 **Milestone:** 6 — A product · **Type:** HITL · **Estimate:** 15–20 hrs
 **Labels:** `milestone-6`, `advanced`, `capstone`
 **App path:** `recruiting-ats/`
+**Maps to:** `step-21-capstone-mcp-app` (course step 21)
 
 ## User story
 

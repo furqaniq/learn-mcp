@@ -7,6 +7,7 @@
 **Milestone:** 1 — A remote MCP server · **Type:** HITL · **Estimate:** 4–6 hrs
 **Labels:** `milestone-1`, `foundation`
 **App path:** `recruiting-ats/`
+**Maps to:** `step-01-hello-world` (course step 01)
 
 ## User story
 

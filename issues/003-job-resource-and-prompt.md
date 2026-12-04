@@ -7,6 +7,7 @@
 **Milestone:** 1 — A remote MCP server · **Type:** AFK · **Estimate:** 3–4 hrs
 **Labels:** `milestone-1`, `foundation`
 **App path:** `recruiting-ats/`
+**Maps to:** `step-03-resources-and-prompts` (course step 03)
 
 ## User story
 

@@ -7,6 +7,7 @@
 **Milestone:** 6 — A product · **Type:** HITL · **Estimate:** 4–6 hrs
 **Labels:** `capstone`, `business`
 **App path:** `recruiting-ats/`
+**Maps to:** none — hackathon-specific deliverable; not `step-22-know-the-exam`
 
 ## User story
 

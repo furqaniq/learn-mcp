@@ -7,6 +7,7 @@
 **Milestone:** 2 — Multi-tenant data & retrieval · **Type:** AFK · **Estimate:** 10–12 hrs
 **Labels:** `milestone-2`, `professional`, `search`, `ai`
 **App path:** `recruiting-ats/`
+**Maps to:** `step-08-semantic-search-pgvector` (course step 08)
 
 ## User story
 

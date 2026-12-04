@@ -7,6 +7,7 @@
 **Milestone:** 6 — A product · **Type:** HITL · **Estimate:** 8–10 hrs
 **Labels:** `milestone-6`, `advanced`, `billing`
 **App path:** `recruiting-ats/`
+**Maps to:** `step-20-billing-and-distribution` (course step 20)
 
 ## User story
 

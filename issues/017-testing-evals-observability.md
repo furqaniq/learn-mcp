@@ -7,6 +7,7 @@
 **Milestone:** 5 — Production · **Type:** AFK · **Estimate:** 6–8 hrs
 **Labels:** `milestone-5`, `advanced`, `testing`
 **App path:** `recruiting-ats/`
+**Maps to:** `step-17-testing-and-observability` (course step 17)
 
 ## User story
 

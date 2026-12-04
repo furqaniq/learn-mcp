@@ -7,6 +7,7 @@
 **Milestone:** 4 — State and long work · **Type:** AFK · **Estimate:** 5–6 hrs
 **Labels:** `milestone-4`, `advanced`, `background-jobs`
 **App path:** `recruiting-ats/`
+**Maps to:** `step-12-queues` (course step 12)
 
 ## User story
 

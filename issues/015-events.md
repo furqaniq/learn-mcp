@@ -7,6 +7,7 @@
 **Milestone:** 4 — State and long work · **Type:** AFK · **Estimate:** 3–4 hrs
 **Labels:** `milestone-4`, `advanced`, `events`
 **App path:** `recruiting-ats/`
+**Maps to:** `step-15-events` (course step 15)
 
 ## User story
 

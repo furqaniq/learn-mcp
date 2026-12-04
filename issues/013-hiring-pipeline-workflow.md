@@ -7,6 +7,7 @@
 **Milestone:** 4 — State and long work · **Type:** AFK · **Estimate:** 6–8 hrs
 **Labels:** `milestone-4`, `advanced`, `workflows`
 **App path:** `recruiting-ats/`
+**Maps to:** `step-13-cloudflare-workflows` (course step 13)
 
 ## User story
 

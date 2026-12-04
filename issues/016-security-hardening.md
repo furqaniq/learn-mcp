@@ -7,6 +7,7 @@
 **Milestone:** 5 — Production · **Type:** HITL · **Estimate:** 8–10 hrs
 **Labels:** `milestone-5`, `advanced`, `security`
 **App path:** `recruiting-ats/`
+**Maps to:** `step-16-security-hardening` (course step 16)
 **Revisit:** after every later issue that adds a tool or data path
 
 ## User story

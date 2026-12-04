@@ -7,6 +7,7 @@
 **Milestone:** 2 — Multi-tenant data & retrieval · **Type:** AFK · **Estimate:** 8–10 hrs
 **Labels:** `milestone-2`, `professional`, `data`
 **App path:** `recruiting-ats/`
+**Maps to:** `step-05-relational-databases` (course step 05)
 
 ## User story
 

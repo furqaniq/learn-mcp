@@ -7,6 +7,7 @@
 **Milestone:** 5 — Production · **Type:** HITL · **Estimate:** 4–6 hrs
 **Labels:** `milestone-5`, `advanced`, `deployment`
 **App path:** `recruiting-ats/`
+**Maps to:** `step-18-deploy-and-test` (course step 18)
 
 ## User story
 

@@ -7,6 +7,7 @@
 **Milestone:** 3 — Screens and know-how · **Type:** HITL · **Estimate:** 5–6 hrs
 **Labels:** `milestone-3`, `professional`, `ui`
 **App path:** `recruiting-ats/`
+**Maps to:** `step-09-generative-ui-mcp-apps` (course step 09)
 
 ## User story
 
