@@ -13,7 +13,7 @@ Authoritative specs: `README.md` (Stockroom's client brief), each `step-XX-.../R
 ## Current state / layout
 
 - App code lives in **`stockroom-app/`** — a TypeScript Cloudflare Worker serving `/mcp`.
-- Working git branch: `recruiting-ats` (kept for history); `main` mirrors the upstream course repo.
+- Working git branch: `stockroom-app` (the fork's default); `main` mirrors the upstream course repo.
 - Issues 001–021 map 1:1 to `step-01`–`step-21`. **Issue 022 is not `step-22`** — `step-22` is exam preparation.
 - Never edit a `step-XX-.../README.md`; those belong to the bootcamp.
 - The old Recruiting/ATS tracker is archived at `docs/archive/recruiting-ats-issue-tracker.md`; do not use it as the current spec.

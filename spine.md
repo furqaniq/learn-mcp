@@ -4,7 +4,7 @@ Project: Stockroom App
 Repo: https://github.com/furqaniq/learn-mcp
 Owner: furqaniq
 Visibility: public
-Default branch: recruiting-ats (working branch; GitHub default is main)
+Default branch: stockroom-app (working branch and GitHub default; main mirrors upstream)
 Last updated: 2026-12-04
 Mode: normal
 
@@ -53,7 +53,7 @@ Mode: normal
 
 ## Decisions & blockers
 
-- 2026-12-04 — Reuse the existing fork `furqaniq/learn-mcp`; work on `recruiting-ats` because `main` mirrors the upstream course repo. App code lives in `stockroom-app/`.
+- 2026-12-04 — Reuse the existing fork `furqaniq/learn-mcp`; work on `stockroom-app` because `main` mirrors the upstream course repo. App code lives in `stockroom-app/`.
 - 2026-12-04 — Backlog remapped to Stockroom for the hackathon: steps 1–20 build the sales assistant, step 21 is Stockroom Inventory, issue 22 is the commercial proposal. The old ATS tracker is archived at `docs/archive/recruiting-ats-issue-tracker.md`.
 - 2026-12-04 — Renamed the app folder, package, and Worker to `stockroom-app`; the MCP service identity is `stockroom`. The new Worker is deployed at `https://stockroom-app.furqaniq.workers.dev`; the old `recruiting-ats` Worker remains until the connector is switched.
 - 2026-12-04 — Issue 001 is HITL only at deploy/connector setup. The subagent implements and tests locally; the parent pauses for the human Cloudflare/Claude/ChatGPT steps.
