@@ -1,6 +1,6 @@
 # Recruiting ATS MCP Server — Notes
 
-Live MCP endpoint: **`https://<worker-name>.<subdomain>.workers.dev/mcp`** _(fill in after the first deploy)_
+Live MCP endpoint: **`https://recruiting-ats.furqaniq.workers.dev/mcp`**
 
 ## What this is
 

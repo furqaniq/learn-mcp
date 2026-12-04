@@ -22,7 +22,7 @@ Mode: normal
 
 | # | Issue file | Title | Status | Tests | Commit | Notes |
 |---|---|---|---|---|---|---|
-| 001 | `issues/001-minimal-remote-mcp-server.md` | Minimal Remote MCP Server | blocked | 5/5 pass (2026-12-04) | pending | CORS fix for Claude/ChatGPT origins; redeploy + connectors + screenshots pending |
+| 001 | `issues/001-minimal-remote-mcp-server.md` | Minimal Remote MCP Server | blocked | 5/5 pass (2026-12-04) | pending | Deployed at recruiting-ats.furqaniq.workers.dev; CORS verified; connectors + screenshots pending |
 | 002 | `issues/002-recruiting-tools-kv.md` | Recruiting Tools on Workers KV | todo | | | |
 | 003 | `issues/003-job-resource-and-prompt.md` | Job Resource and Interview-Questions Prompt | todo | | | |
 | 004 | `issues/004-auth-agencies-roles.md` | Auth: Agencies, Roles, and Sign-In | todo | | | HITL |
@@ -65,4 +65,4 @@ Mode: normal
 
 | Date | Issue | Result | Commit | Notes |
 |---|---|---|---|---|
-| 2026-12-04 | 001 | blocked | pending | Scaffold + CORS fix, 5/5 tests green; awaiting redeploy/connector/screenshots |
+| 2026-12-04 | 001 | blocked | pending | Live at recruiting-ats.furqaniq.workers.dev; OPTIONS + tools/list + ping verified; awaiting connectors/screenshots |
