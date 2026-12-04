@@ -6,7 +6,10 @@ import { createServer } from "./server";
  * request data, so any isolate can serve any request; its factory callback
  * builds a fresh MCP server per request.
  */
-const handler = createMcpHandler(() => createServer(), { route: "/mcp" });
+const handler = createMcpHandler(() => createServer(), {
+  route: "/mcp",
+  allowedOriginHostnames: ["claude.ai", "chatgpt.com", "chat.openai.com"],
+});
 
 export default {
   fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {

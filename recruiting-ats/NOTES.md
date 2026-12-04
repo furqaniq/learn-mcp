@@ -62,6 +62,23 @@ rejects a request without one, so `test/helpers.ts` and `test/concurrency.test.t
 set `Host: localhost` before calling `SELF.fetch`. This is a test harness
 detail; real clients send a Host header normally.
 
+### Browser origins
+
+The `agents` handler validates the browser `Origin` header on `/mcp` and
+rejects unknown origins with `403 Invalid Origin`. The allowlist in
+`src/index.ts` is intentionally narrow:
+
+```ts
+allowedOriginHostnames: ["claude.ai", "chatgpt.com", "chat.openai.com"]
+```
+
+Those are the hosts Claude and ChatGPT load connector traffic from; localhost
+and the Worker's own `workers.dev` hostname are allowed by the handler's
+defaults. To support another browser/MCP client, add its Origin hostname (no
+scheme or path) to that array and redeploy. Do not switch to `"*"` — the
+handler would then accept requests from any website. `test/cors.test.ts` guards
+both the preflight and a browser-origin `tools/call`.
+
 ## Remaining human-in-the-loop steps
 
 1. **Authenticate and deploy** (needs a Cloudflare account):

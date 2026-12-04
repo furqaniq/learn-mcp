@@ -22,7 +22,7 @@ Mode: normal
 
 | # | Issue file | Title | Status | Tests | Commit | Notes |
 |---|---|---|---|---|---|---|
-| 001 | `issues/001-minimal-remote-mcp-server.md` | Minimal Remote MCP Server | blocked | 3/3 pass (2026-12-04) | pending | Local green; HITL deploy + connectors + screenshots pending |
+| 001 | `issues/001-minimal-remote-mcp-server.md` | Minimal Remote MCP Server | blocked | 5/5 pass (2026-12-04) | pending | CORS fix for Claude/ChatGPT origins; redeploy + connectors + screenshots pending |
 | 002 | `issues/002-recruiting-tools-kv.md` | Recruiting Tools on Workers KV | todo | | | |
 | 003 | `issues/003-job-resource-and-prompt.md` | Job Resource and Interview-Questions Prompt | todo | | | |
 | 004 | `issues/004-auth-agencies-roles.md` | Auth: Agencies, Roles, and Sign-In | todo | | | HITL |
@@ -59,9 +59,10 @@ Mode: normal
 - 2026-12-04 — Each issue is implemented in its own subagent; the parent verifies, de-slops, commits, pushes, and asks before the next issue.
 - 2026-12-04 — Issue 001 code and tests are complete; marked `blocked` only on Cloudflare auth/deploy, Claude/ChatGPT connector setup, and screenshots.
 - 2026-12-04 — De-slop: manual review and cleanup. No lint tooling added yet; issue 017 owns CI/evals/observability, and the anti-slop install is deferred pending a tooling choice.
+- 2026-12-04 — Claude's browser connector failed because the stateless handler rejected `Origin: https://claude.ai`. Added a narrow `allowedOriginHostnames` allowlist (`claude.ai`, `chatgpt.com`, `chat.openai.com`) and a CORS preflight regression test.
 
 ## Session log
 
 | Date | Issue | Result | Commit | Notes |
 |---|---|---|---|---|
-| 2026-12-04 | 001 | blocked | pending | Scaffold + 3/3 tests green; awaiting HITL deploy/connector/screenshots |
+| 2026-12-04 | 001 | blocked | pending | Scaffold + CORS fix, 5/5 tests green; awaiting redeploy/connector/screenshots |
