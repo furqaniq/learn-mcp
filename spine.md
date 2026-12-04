@@ -22,7 +22,7 @@ Mode: normal
 
 | # | Issue file | Title | Status | Tests | Commit | Notes |
 |---|---|---|---|---|---|---|
-| 001 | `issues/001-minimal-remote-mcp-server.md` | Minimal Remote MCP Server | blocked | 5/5 pass (2026-12-04) | pending | Renamed to `stockroom-app`; redeploy + connectors + screenshots pending |
+| 001 | `issues/001-minimal-remote-mcp-server.md` | Minimal Remote MCP Server | blocked | 5/5 pass (2026-12-04) | pending | Live at stockroom-app.furqaniq.workers.dev; Claude screenshot present; ChatGPT + screenshot pending |
 | 002 | `issues/002-sales-notes-tools-kv.md` | Sales Notes Tools on Workers KV | todo | | | |
 | 003 | `issues/003-note-resource-and-prompt.md` | Note Resource and Summarize Prompt | todo | | | |
 | 004 | `issues/004-auth-companies-roles.md` | Auth: Companies, Roles, and Sign-In | todo | | | HITL |
@@ -55,7 +55,7 @@ Mode: normal
 
 - 2026-12-04 — Reuse the existing fork `furqaniq/learn-mcp`; work on `recruiting-ats` because `main` mirrors the upstream course repo. App code lives in `stockroom-app/`.
 - 2026-12-04 — Backlog remapped to Stockroom for the hackathon: steps 1–20 build the sales assistant, step 21 is Stockroom Inventory, issue 22 is the commercial proposal. The old ATS tracker is archived at `docs/archive/recruiting-ats-issue-tracker.md`.
-- 2026-12-04 — Renamed the app folder, package, and Worker to `stockroom-app`; the MCP service identity is `stockroom`. The old `recruiting-ats` deployment remains only until the new Worker is verified.
+- 2026-12-04 — Renamed the app folder, package, and Worker to `stockroom-app`; the MCP service identity is `stockroom`. The new Worker is deployed at `https://stockroom-app.furqaniq.workers.dev`; the old `recruiting-ats` Worker remains until the connector is switched.
 - 2026-12-04 — Issue 001 is HITL only at deploy/connector setup. The subagent implements and tests locally; the parent pauses for the human Cloudflare/Claude/ChatGPT steps.
 - 2026-12-04 — Each issue is implemented in its own subagent; the parent verifies, de-slops, commits, pushes, and asks before the next issue.
 - 2026-12-04 — De-slop: manual review and cleanup. No lint tooling added yet; issue 017 owns CI/evals/observability, and the anti-slop install is deferred pending a tooling choice.
@@ -66,4 +66,4 @@ Mode: normal
 | Date | Issue | Result | Commit | Notes |
 |---|---|---|---|---|
 | 2026-12-04 | — | done | pending | Remapped the backlog and app to Stockroom; archived the ATS tracker |
-| 2026-12-04 | 001 | blocked | pending | Renamed to `stockroom-app`; 5/5 tests green; awaiting redeploy + connector + screenshots |
+| 2026-12-04 | 001 | blocked | pending | Live at stockroom-app.furqaniq.workers.dev; Claude verified; awaiting ChatGPT + screenshots |
