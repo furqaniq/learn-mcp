@@ -27,7 +27,7 @@ Replace the hello-world tools with Stockroom's first sales toolset, backed by Wo
 
 ### Storage
 
-- KV binding `STOCKROOM_KV`.
+- KV binding `NOTES` (the binding name in [`step-02-tool-design/README.md`](../step-02-tool-design/README.md)).
 - Keys: `note:<id>`.
 - Seed 20 notes across at least five accounts with `npm run seed`; keep the seed idempotent.
 - Return structured, recoverable tool errors for unknown IDs and invalid input instead of throwing.

@@ -25,7 +25,7 @@ Mode: strict bootcamp submission format (`SUBMITTING.md`)
 |---|---|---|---|---|---|---|
 | 00 | `step-00-readiness-check/README.md` | `step-00-readiness-check/` | done | n/a | n/a | Tool versions, 7-check answers, hours (15 min) and reflection recorded; `step-00-done` tagged |
 | 001 | `issues/001-minimal-remote-mcp-server.md` | `step-01-hello-world/` | done | 8/8 pass (2026-12-20) | `https://learn-mcp-step-01.furqaniq.workers.dev/mcp` | Worker `learn-mcp-step-01` deployed with `cf`; typecheck clean; `claude.png` and `chatgpt.png` committed; NOTES complete; `step-01-done` tagged |
-| 002 | `issues/002-sales-notes-tools-kv.md` | `step-02-tool-design/` | todo | | | |
+| 002 | `issues/002-sales-notes-tools-kv.md` | `step-02-tool-design/` | HITL pending | 22/22 pass (2026-12-20) | `https://learn-mcp-step-02.furqaniq.workers.dev/mcp` | Four notes tools on KV `NOTES`; 20-note seed idempotent; typecheck/build pass; client screenshots, eval results, NOTES and tag pending |
 | 003 | `issues/003-note-resource-and-prompt.md` | `step-03-resources-and-prompts/` | todo | | | |
 | 004 | `issues/004-auth-companies-roles.md` | `step-04-auth/` | todo | | | HITL |
 | 005 | `issues/005-neon-sales-schema-read-tools.md` | `step-05-relational-databases/` | todo | | | |
@@ -54,21 +54,21 @@ Mode: strict bootcamp submission format (`SUBMITTING.md`)
 | Fork the repo to own GitHub account | Done — `furqaniq/learn-mcp` |
 | Fork synced with bootcamp repo (`main` matches upstream) | Done — `main` at `e518e39` |
 | Start with Step 00 readiness check | **Done** — `step-00-readiness-check/NOTES.md` complete; `step-00-done` tagged and pushed |
-| Build step by step in the fork, code inside `step-NN-.../` | **Step 01 only** — code in `step-01-hello-world/`; Steps 02–21 todo |
-| Deploy each step to own Cloudflare as `learn-mcp-step-NN` | **Step 01 only** — `https://learn-mcp-step-01.furqaniq.workers.dev/mcp` |
-| Screenshots `claude.png` / `chatgpt.png` in the step folder | **Done for Step 01** — `claude.png` and `chatgpt.png` both show `greet` in their clients |
-| `NOTES.md` starts with live URL + reflection lines | Step 01 live URL, hours and reflection complete; Practice line still pending (ungraded) |
-| Tag each finished step `step-NN-done` and push | `step-00-done` and `step-01-done` tagged and pushed |
+| Build step by step in the fork, code inside `step-NN-.../` | **Steps 01–02** — Step 02 code in `step-02-tool-design/`; Steps 03–21 todo |
+| Deploy each step to own Cloudflare as `learn-mcp-step-NN` | **Steps 01–02** — `learn-mcp-step-01` and `learn-mcp-step-02` deployed |
+| Screenshots `claude.png` / `chatgpt.png` in the step folder | **Done for Step 01**; Step 02 screenshots pending |
+| `NOTES.md` starts with live URL + reflection lines | Step 01 complete (Practice pending, ungraded); Step 02 NOTES draft pending approval |
+| Tag each finished step `step-NN-done` and push | `step-00-done` and `step-01-done` tagged and pushed; `step-02-done` pending |
 | Do not open PRs on the bootcamp repo | Complied — no PRs opened |
 | Submit fork URL via the form | **Not submitted yet** — https://forms.gle/u1m8F7UjDJxk3J9M6 |
 | Deadline | Sunday **17 January 2027, 11:59 PM PKT** (extended upstream) |
 
 ## Current
 
-- Current: Step 00 and Step 01 are done and tagged.
-- Next: submit the fork URL / update the form with Step 01 and its live URL; then start Step 02 in a new subagent once the user confirms. Optionally add the ungraded `Practice:` line after answering the Step 01 questions.
-- Do not start Step 02 until Step 01 is complete.
-- Active blocker: none for Step 00/Step 01. Hackathon submission form still to be submitted/updated by the learner.
+- Current: Step 02 code and deployment are done; `NOTES.md` draft, Claude/ChatGPT screenshots, and real-client eval results are pending.
+- Next: show the Step 02 `NOTES.md` draft for approval; run the 10 eval prompts in Claude and ChatGPT and capture `claude.png` / `chatgpt.png`; update `evals/tool-selection.json`; then tag `step-02-done`.
+- Active blocker: Step 02 `NOTES.md` not yet saved (awaiting learner draft approval); screenshots and client eval results pending.
+- Also pending: submit/update the hackathon form with Step 02 once tagged.
 
 ## Decisions & blockers
 

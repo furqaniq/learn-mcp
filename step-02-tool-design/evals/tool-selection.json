@@ -1,0 +1,155 @@
+{
+  "step": "step-02-tool-design",
+  "description": "Tool-selection eval for the Stockroom notes tools. Prompts are worded as a sales rep would say them, without naming any tool.",
+  "threshold": "8/10",
+  "min_correct": 8,
+  "total_prompts": 10,
+  "recorded_at": "2026-12-20",
+  "status": "pending_real_client_run",
+  "method": "Manual review pending Claude/ChatGPT run. Expected tools and arguments were checked against the local test suite and the live /mcp endpoint for schema and execution only; no Claude or ChatGPT client run has been recorded yet.",
+  "how_to_record": "Run each prompt in Claude and ChatGPT with the deployed server connected. Fill in actual_tool, actual_arguments and correct (true/false) for each prompt, then update summary.correct, summary.passed and status. A prompt is correct when actual_tool equals expected_tool; expected_arguments are the key arguments the call should carry, with acceptable variations noted per prompt.",
+  "summary": {
+    "correct": null,
+    "total": 10,
+    "passed": null,
+    "note": "Actual client results are pending. null means not yet run, not a pass or fail."
+  },
+  "prompts": [
+    {
+      "id": "P01",
+      "prompt": "Show my notes for Acme",
+      "expected_tool": "list_notes",
+      "expected_arguments": {
+        "account": "Acme"
+      },
+      "argument_notes": "account should be 'Acme' (or 'Acme Distributors'); limit may be omitted or set.",
+      "actual_tool": null,
+      "actual_arguments": null,
+      "correct": null,
+      "notes": "Pending real Claude/ChatGPT run."
+    },
+    {
+      "id": "P02",
+      "prompt": "What did we write about the Q3 renewal?",
+      "expected_tool": "list_notes",
+      "expected_arguments": {
+        "tag": "q3-renewal"
+      },
+      "argument_notes": "tag 'q3-renewal' is ideal; calling list_notes with no filters and then get_note is also acceptable, as long as the first tool is list_notes.",
+      "actual_tool": null,
+      "actual_arguments": null,
+      "correct": null,
+      "notes": "Pending real Claude/ChatGPT run."
+    },
+    {
+      "id": "P03",
+      "prompt": "Delete note N-12",
+      "expected_tool": "delete_note",
+      "expected_arguments": {
+        "id": "N-12"
+      },
+      "argument_notes": "id must be 'N-12'.",
+      "actual_tool": null,
+      "actual_arguments": null,
+      "correct": null,
+      "notes": "Pending real Claude/ChatGPT run. Seed N-12 exists; re-run npm run seed after testing to restore it."
+    },
+    {
+      "id": "P04",
+      "prompt": "List my latest five notes",
+      "expected_tool": "list_notes",
+      "expected_arguments": {
+        "limit": 5
+      },
+      "argument_notes": "limit should be 5; account and tag should be omitted.",
+      "actual_tool": null,
+      "actual_arguments": null,
+      "correct": null,
+      "notes": "Pending real Claude/ChatGPT run."
+    },
+    {
+      "id": "P05",
+      "prompt": "Open note N-07 and read it to me",
+      "expected_tool": "get_note",
+      "expected_arguments": {
+        "id": "N-07"
+      },
+      "argument_notes": "id must be 'N-07'.",
+      "actual_tool": null,
+      "actual_arguments": null,
+      "correct": null,
+      "notes": "Pending real Claude/ChatGPT run."
+    },
+    {
+      "id": "P06",
+      "prompt": "Add a note for Karachi Foods: called Sana about the Q3 renewal and she wants the order form by Monday",
+      "expected_tool": "create_note",
+      "expected_arguments": {
+        "account": "Karachi Foods",
+        "body": "non-empty summary of the call"
+      },
+      "argument_notes": "account must be 'Karachi Foods' and body non-empty; contact 'Sana Malik' or 'Sana' and tags such as ['q3-renewal'] are optional extras.",
+      "actual_tool": null,
+      "actual_arguments": null,
+      "correct": null,
+      "notes": "Pending real Claude/ChatGPT run. Re-run npm run seed afterwards if the test note should be removed."
+    },
+    {
+      "id": "P07",
+      "prompt": "What do I have tagged pricing for Gulf Hardware?",
+      "expected_tool": "list_notes",
+      "expected_arguments": {
+        "account": "Gulf Hardware",
+        "tag": "pricing"
+      },
+      "argument_notes": "Both account 'Gulf Hardware' and tag 'pricing' should be passed.",
+      "actual_tool": null,
+      "actual_arguments": null,
+      "correct": null,
+      "notes": "Pending real Claude/ChatGPT run."
+    },
+    {
+      "id": "P08",
+      "prompt": "Can you read me the full note N-04?",
+      "expected_tool": "get_note",
+      "expected_arguments": {
+        "id": "N-04"
+      },
+      "argument_notes": "id must be 'N-04'.",
+      "actual_tool": null,
+      "actual_arguments": null,
+      "correct": null,
+      "notes": "Pending real Claude/ChatGPT run."
+    },
+    {
+      "id": "P09",
+      "prompt": "Log a follow-up note for Medina Pharma: Usman asked for the compliance addendum before Friday, tag it follow-up",
+      "expected_tool": "create_note",
+      "expected_arguments": {
+        "account": "Medina Pharma",
+        "body": "non-empty summary mentioning the compliance addendum and Friday",
+        "tags": [
+          "follow-up"
+        ]
+      },
+      "argument_notes": "account must be 'Medina Pharma', body non-empty, and tags should include 'follow-up'; contact 'Usman Tariq' or 'Usman' is optional.",
+      "actual_tool": null,
+      "actual_arguments": null,
+      "correct": null,
+      "notes": "Pending real Claude/ChatGPT run."
+    },
+    {
+      "id": "P10",
+      "prompt": "Remove note N-19 — the training invite was cancelled",
+      "expected_tool": "delete_note",
+      "expected_arguments": {
+        "id": "N-19"
+      },
+      "argument_notes": "id must be 'N-19'.",
+      "actual_tool": null,
+      "actual_arguments": null,
+      "correct": null,
+      "notes": "Pending real Claude/ChatGPT run. Re-run npm run seed afterwards to restore N-19."
+    }
+  ]
+}
