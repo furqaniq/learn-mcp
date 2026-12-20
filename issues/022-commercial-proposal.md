@@ -6,7 +6,7 @@
 
 **Milestone:** 6 — A product · **Type:** HITL · **Estimate:** 4–6 hrs
 **Labels:** `capstone`, `business`
-**App path:** `stockroom-app/`
+**App path:** `step-21-capstone-mcp-app/`
 **Maps to:** none — hackathon-specific deliverable; not `step-22-know-the-exam`
 
 ## User story
@@ -48,7 +48,7 @@ Use real numbers from the deployed app and provider pricing pages; label every e
 
 ## Deliverables
 
-- `stockroom-app/PROPOSAL.md` (or `docs/commercial-proposal.md`)
+- `step-21-capstone-mcp-app/PROPOSAL.md` (or `docs/commercial-proposal.md`)
 - A pricing/limits table matching the implementation
 - Cost-to-serve worksheet with assumptions
 

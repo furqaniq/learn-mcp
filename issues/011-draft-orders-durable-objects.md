@@ -6,7 +6,7 @@
 
 **Milestone:** 4 — State and long work · **Type:** AFK · **Estimate:** 5–6 hrs
 **Labels:** `milestone-4`, `advanced`, `state`
-**App path:** `stockroom-app/`
+**App path:** `step-11-durable-objects/`
 **Maps to:** `step-11-durable-objects` (course step 11)
 
 ## User story

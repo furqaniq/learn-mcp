@@ -6,7 +6,7 @@
 
 **Milestone:** 2 — Multi-tenant data & retrieval · **Type:** AFK · **Estimate:** 8–10 hrs
 **Labels:** `milestone-2`, `professional`, `data`, `security`
-**App path:** `stockroom-app/`
+**App path:** `step-06-neon-production/`
 **Maps to:** `step-06-neon-production` (course step 06)
 
 ## User story

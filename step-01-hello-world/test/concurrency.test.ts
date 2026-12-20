@@ -1,18 +1,18 @@
-import { SELF } from "cloudflare:test";
+import { exports } from "cloudflare:workers";
 import { describe, expect, it } from "vitest";
 
 const PROTOCOL_VERSION = "2026-07-28";
 
-interface PingPayload {
+interface GreetPayload {
   jsonrpc: string;
   id: number;
   result: {
-    structuredContent: { ok: boolean; service: string; time: string };
+    structuredContent: { greeting: string };
   };
 }
 
-async function ping(id: number): Promise<PingPayload> {
-  const response = await SELF.fetch(
+async function greet(id: number, name: string): Promise<GreetPayload> {
+  const response = await exports.default.fetch(
     new Request("http://localhost/mcp", {
       method: "POST",
       headers: {
@@ -21,15 +21,15 @@ async function ping(id: number): Promise<PingPayload> {
         accept: "application/json",
         "mcp-protocol-version": PROTOCOL_VERSION,
         "mcp-method": "tools/call",
-        "mcp-name": "ping",
+        "mcp-name": "greet",
       },
       body: JSON.stringify({
         jsonrpc: "2.0",
         id,
         method: "tools/call",
         params: {
-          name: "ping",
-          arguments: {},
+          name: "greet",
+          arguments: { name },
           _meta: {
             "io.modelcontextprotocol/protocolVersion": PROTOCOL_VERSION,
             "io.modelcontextprotocol/clientCapabilities": {},
@@ -40,24 +40,22 @@ async function ping(id: number): Promise<PingPayload> {
   );
 
   expect(response.status).toBe(200);
-  return (await response.json()) as PingPayload;
+  return (await response.json()) as GreetPayload;
 }
 
 describe("stateless request handling", () => {
-  it("answers 20 concurrent ping calls with independent responses", async () => {
-    const ids = Array.from({ length: 20 }, (_, index) => index + 1);
+  it("answers 20 concurrent greet calls with each caller's own name", async () => {
+    const names = Array.from({ length: 20 }, (_, index) => `Customer ${index + 1}`);
 
-    const responses = await Promise.all(ids.map((id) => ping(id)));
+    const responses = await Promise.all(
+      names.map((name, index) => greet(index + 1, name)),
+    );
 
-    expect(responses).toHaveLength(ids.length);
+    expect(responses).toHaveLength(names.length);
     for (const [index, response] of responses.entries()) {
       expect(response.jsonrpc).toBe("2.0");
-      expect(response.id).toBe(ids[index]);
-      expect(response.result.structuredContent).toMatchObject({
-        ok: true,
-        service: "stockroom",
-      });
-      expect(Number.isNaN(Date.parse(response.result.structuredContent.time))).toBe(false);
+      expect(response.id).toBe(index + 1);
+      expect(response.result.structuredContent.greeting).toContain(names[index]);
     }
   });
 });

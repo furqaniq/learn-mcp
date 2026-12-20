@@ -6,7 +6,7 @@
 
 **Milestone:** 6 — A product · **Type:** HITL · **Estimate:** 8–10 hrs
 **Labels:** `milestone-6`, `advanced`, `billing`
-**App path:** `stockroom-app/`
+**App path:** `step-20-billing-and-distribution/`
 **Maps to:** `step-20-billing-and-distribution` (course step 20)
 
 ## User story

@@ -6,7 +6,7 @@
 
 **Milestone:** 5 — Production · **Type:** AFK · **Estimate:** 6–8 hrs
 **Labels:** `milestone-5`, `advanced`, `testing`
-**App path:** `stockroom-app/`
+**App path:** `step-17-testing-and-observability/`
 **Maps to:** `step-17-testing-and-observability` (course step 17)
 
 ## User story
@@ -58,7 +58,7 @@ As a maintainer, I can change a tool and know immediately whether tests, tenant 
 ## Deliverables
 
 - Test suites and fixtures
-- `stockroom-app/evals/` runner and results table
+- `step-17-testing-and-observability/evals/` runner and results table
 - `.github/workflows/ci.yml`
 - `ARCHITECTURE.md`, `OBSERVABILITY.md`, boundary check script
 

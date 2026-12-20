@@ -6,7 +6,7 @@
 
 **Milestone:** 4 — State and long work · **Type:** AFK · **Estimate:** 5–6 hrs
 **Labels:** `milestone-4`, `advanced`, `background-jobs`
-**App path:** `stockroom-app/`
+**App path:** `step-12-queues/`
 **Maps to:** `step-12-queues` (course step 12)
 
 ## User story
@@ -20,7 +20,7 @@ Add a queue-backed bulk order import.
 ### Tool
 
 - `bulk_import_orders` — input `{ csv: string }`; validates the header (`customer_email,product_sku,quantity,ordered_at`) and a size limit (for example, 100 rows / 100 KB).
-- Splits rows into batches, sends `TenantEnvelope` messages to the `stockroom-app-order-imports` queue, records an `imports` row, and returns `{ import_id }`.
+- Splits rows into batches, sends `TenantEnvelope` messages to the `learn-mcp-step-12-order-imports` queue, records an `imports` row, and returns `{ import_id }`.
 - `get_import_status` — returns `status`, `rows_total`, `rows_done`, `rows_failed`, and a bounded list of row errors.
 
 ### Consumer

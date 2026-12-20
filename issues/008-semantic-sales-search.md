@@ -6,7 +6,7 @@
 
 **Milestone:** 2 — Multi-tenant data & retrieval · **Type:** AFK · **Estimate:** 10–12 hrs
 **Labels:** `milestone-2`, `professional`, `search`, `ai`
-**App path:** `stockroom-app/`
+**App path:** `step-08-semantic-search-pgvector/`
 **Maps to:** `step-08-semantic-search-pgvector` (course step 08)
 
 ## User story
@@ -52,7 +52,7 @@ Add pgvector search over sales policies and product descriptions, scoped by the 
 
 - pgvector migration and embedding script
 - Search/index tools
-- `stockroom-app/evals/retrieval.json` and the eval runner
+- `step-08-semantic-search-pgvector/evals/retrieval.json` and the eval runner
 - `NOTES.md` section on chunking, dimensions, and the abstention threshold
 
 ## Blocked by

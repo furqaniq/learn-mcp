@@ -6,7 +6,7 @@
 
 **Milestone:** 5 — Production · **Type:** HITL · **Estimate:** 4–6 hrs
 **Labels:** `milestone-5`, `advanced`, `deployment`
-**App path:** `stockroom-app/`
+**App path:** `step-18-deploy-and-test/`
 **Maps to:** `step-18-deploy-and-test` (course step 18)
 
 ## User story
@@ -45,7 +45,7 @@ Record screenshots and any client-specific behavior differences.
 - [ ] A rollback of the Worker release is rehearsed and documented.
 - [ ] No secrets are committed; production secrets are set through Wrangler.
 - [ ] `RELEASE.md` is complete enough for another maintainer to deploy.
-- [ ] Client screenshots are stored in `stockroom-app/deploy/`.
+- [ ] Client screenshots are stored in `step-18-deploy-and-test/deploy/`.
 
 ## Verification
 

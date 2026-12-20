@@ -6,7 +6,7 @@
 
 **Milestone:** 2 — Multi-tenant data & retrieval · **Type:** AFK · **Estimate:** 6–8 hrs
 **Labels:** `milestone-2`, `professional`, `security`
-**App path:** `stockroom-app/`
+**App path:** `step-07-multi-tenancy/`
 **Maps to:** `step-07-multi-tenancy` (course step 07)
 
 ## User story
@@ -43,7 +43,7 @@ Make the company a first-class request context and prove isolation with automate
 
 ## Deliverables
 
-- `stockroom-app/TENANCY.md`
+- `step-07-multi-tenancy/TENANCY.md`
 - Tenant module, router, and helpers
 - Company administration tools
 - `test/tenancy/` isolation suite

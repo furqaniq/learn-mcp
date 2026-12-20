@@ -6,7 +6,7 @@
 
 **Milestone:** 1 — A remote MCP server · **Type:** AFK · **Estimate:** 4–5 hrs
 **Labels:** `milestone-1`, `foundation`
-**App path:** `stockroom-app/`
+**App path:** `step-02-tool-design/`
 **Maps to:** `step-02-tool-design` (course step 02)
 
 ## User story
@@ -50,13 +50,13 @@ Replace the hello-world tools with Stockroom's first sales toolset, backed by Wo
 
 - `npm test` — schema, filter, and unknown-ID tests
 - Manual prompts in Claude and ChatGPT: "Show my notes for Acme", "What did we write about the Q3 renewal?", "Delete note N-12"
-- Record the eval prompts and results in `stockroom-app/evals/tool-selection.json`
+- Record the eval prompts and results in `step-02-tool-design/evals/tool-selection.json`
 
 ## Deliverables
 
 - Updated server with the notes tools
 - Seed script and sample data
-- `stockroom-app/evals/tool-selection.json`
+- `step-02-tool-design/evals/tool-selection.json`
 - `NOTES.md` entry covering the KV layout and its temporary status
 
 ## Blocked by

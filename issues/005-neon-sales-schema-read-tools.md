@@ -6,7 +6,7 @@
 
 **Milestone:** 2 — Multi-tenant data & retrieval · **Type:** AFK · **Estimate:** 8–10 hrs
 **Labels:** `milestone-2`, `professional`, `data`
-**App path:** `stockroom-app/`
+**App path:** `step-05-relational-databases/`
 **Maps to:** `step-05-relational-databases` (course step 05)
 
 ## User story
@@ -32,7 +32,7 @@ Create the Neon Postgres schema in third normal form, load a year of flat sales 
 
 ## Acceptance criteria
 
-- [ ] Migrations are idempotent and live in `stockroom-app/migrations/`.
+- [ ] Migrations are idempotent and live in `step-05-relational-databases/migrations/`.
 - [ ] The schema passes a 3NF review: no repeating customer/product attributes, no transitive dependencies, and every non-key column depends on its table's key.
 - [ ] `describe_schema` output matches the live database.
 - [ ] Each of the ten business questions returns correct results and is scoped to the caller's company.

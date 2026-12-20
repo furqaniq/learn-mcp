@@ -1,69 +1,73 @@
 # Development Spine
 
-Project: Stockroom App
+Project: Stockroom App (Build and Sell MCP Apps: The CCDV-F Bootcamp Part I)
 Repo: https://github.com/furqaniq/learn-mcp
 Owner: furqaniq
 Visibility: public
-Default branch: stockroom-app (working branch and GitHub default; main mirrors upstream)
-Last updated: 2026-12-04
-Mode: normal
+Default branch: stockroom-app (fork default; `main` synced with upstream `e518e39`)
+Last updated: 2026-12-20
+Mode: strict bootcamp submission format (`SUBMITTING.md`)
 
 ## Commands
 
 | Purpose | Command |
 |---|---|
-| Unit/integration tests | `cd stockroom-app && npm test` |
-| Lint/format | none configured yet (deferred to issue 017) |
-| Typecheck/build | `cd stockroom-app && npm run typecheck` |
-| E2E | not applicable — MCP server, no web UI yet |
-| Dev server | `cd stockroom-app && npm run dev` → `http://localhost:8787/mcp` |
+| Unit/integration tests | `cd step-01-hello-world && npm test` |
+| Typecheck | `cd step-01-hello-world && npm run typecheck` |
+| Dev server | `cd step-01-hello-world && npm run dev` |
+| Deploy | `cd step-01-hello-world && npm run deploy` |
+| Work checker | `python3 .claude/skills/work-checker/scripts/check.py stepcheck step-01 --run --live --save step-01-hello-world/step-check.md` |
+| Git sync | `git fetch upstream && git merge upstream/main`, and `git push origin upstream/main:main` |
 
 ## Issue progress
 
-| # | Issue file | Title | Status | Tests | Commit | Notes |
+| # | Issue file | Step folder | Status | Tests | Live URL | Notes |
 |---|---|---|---|---|---|---|
-| 001 | `issues/001-minimal-remote-mcp-server.md` | Minimal Remote MCP Server | blocked | 5/5 pass (2026-12-04) | pending | Live at stockroom-app.furqaniq.workers.dev; Claude screenshot present; ChatGPT + screenshot pending |
-| 002 | `issues/002-sales-notes-tools-kv.md` | Sales Notes Tools on Workers KV | todo | | | |
-| 003 | `issues/003-note-resource-and-prompt.md` | Note Resource and Summarize Prompt | todo | | | |
-| 004 | `issues/004-auth-companies-roles.md` | Auth: Companies, Roles, and Sign-In | todo | | | HITL |
-| 005 | `issues/005-neon-sales-schema-read-tools.md` | Relational Database Design (3NF) and Read Tools | todo | | | |
-| 006 | `issues/006-production-data-tools.md` | Production Data Tools on Neon | todo | | | |
-| 007 | `issues/007-multi-tenancy.md` | Multi-Tenancy by Design | todo | | | |
-| 008 | `issues/008-semantic-sales-search.md` | Semantic Search Over Sales Policies and Products | todo | | | |
-| 009 | `issues/009-fixed-widgets.md` | Generative UI: Fixed Widgets | todo | | | HITL visual check |
-| 010 | `issues/010-sales-review-skill.md` | Sales Review Skill and Company Playbook | todo | | | |
-| 011 | `issues/011-draft-orders-durable-objects.md` | Per-User State with Durable Objects | todo | | | |
-| 012 | `issues/012-bulk-order-import-queues.md` | Bulk Order Import with Queues | todo | | | |
-| 013 | `issues/013-sales-report-workflow.md` | Durable Sales Reports with Workflows | todo | | | |
-| 014 | `issues/014-tasks-extension.md` | Long-Running Work with the Tasks Extension | todo | | | |
-| 015 | `issues/015-events.md` | Events for Orders and Sales Thresholds | todo | | | |
-| 016 | `issues/016-security-hardening.md` | Security Hardening | todo | | | HITL security review |
-| 017 | `issues/017-testing-evals-observability.md` | Testing, Evals, and Observability | todo | | | |
-| 018 | `issues/018-deploy-and-client-testing.md` | Deploy and Test Across Clients | todo | | | HITL client pass |
-| 019 | `issues/019-generative-ui-dashboard.md` | Generative UI Dashboard | todo | | | HITL visual check |
-| 020 | `issues/020-billing-and-distribution.md` | Billing and Distribution | todo | | | HITL Stripe/directory |
-| 021 | `issues/021-capstone-stockroom-inventory.md` | Capstone: Stockroom Inventory | todo | | | HITL stranger test |
-| 022 | `issues/022-commercial-proposal.md` | Commercial Proposal | todo | | | HITL business judgment |
+| 00 | `step-00-readiness-check/README.md` | `step-00-readiness-check/` | in progress | n/a | n/a | Tool versions recorded (Node 24.24.0); learner answers + reflection pending; `step-00-done` tag pending |
+| 001 | `issues/001-minimal-remote-mcp-server.md` | `step-01-hello-world/` | HITL pending | 8/8 pass (2026-12-20) | `https://learn-mcp-step-01.furqaniq.workers.dev/mcp` | Worker `learn-mcp-step-01` deployed with `cf`; typecheck clean; Claude/ChatGPT screenshots, NOTES placeholders, reflections, and `step-01-done` tag pending |
+| 002 | `issues/002-sales-notes-tools-kv.md` | `step-02-tool-design/` | todo | | | |
+| 003 | `issues/003-note-resource-and-prompt.md` | `step-03-resources-and-prompts/` | todo | | | |
+| 004 | `issues/004-auth-companies-roles.md` | `step-04-auth/` | todo | | | HITL |
+| 005 | `issues/005-neon-sales-schema-read-tools.md` | `step-05-relational-databases/` | todo | | | |
+| 006 | `issues/006-production-data-tools.md` | `step-06-neon-production/` | todo | | | |
+| 007 | `issues/007-multi-tenancy.md` | `step-07-multi-tenancy/` | todo | | | |
+| 008 | `issues/008-semantic-sales-search.md` | `step-08-semantic-search-pgvector/` | todo | | | |
+| 009 | `issues/009-fixed-widgets.md` | `step-09-generative-ui-mcp-apps/` | todo | | | HITL visual check |
+| 010 | `issues/010-sales-review-skill.md` | `step-10-skills-over-mcp/` | todo | | | |
+| 011 | `issues/011-draft-orders-durable-objects.md` | `step-11-durable-objects/` | todo | | | |
+| 012 | `issues/012-bulk-order-import-queues.md` | `step-12-queues/` | todo | | | |
+| 013 | `issues/013-sales-report-workflow.md` | `step-13-cloudflare-workflows/` | todo | | | |
+| 014 | `issues/014-tasks-extension.md` | `step-14-tasks/` | todo | | | |
+| 015 | `issues/015-events.md` | `step-15-events/` | todo | | | |
+| 016 | `issues/016-security-hardening.md` | `step-16-security-hardening/` | todo | | | HITL security review |
+| 017 | `issues/017-testing-evals-observability.md` | `step-17-testing-and-observability/` | todo | | | |
+| 018 | `issues/018-deploy-and-client-testing.md` | `step-18-deploy-and-test/` | todo | | | HITL client pass |
+| 019 | `issues/019-generative-ui-dashboard.md` | `step-19-generative-ui-dashboard/` | todo | | | HITL visual check |
+| 020 | `issues/020-billing-and-distribution.md` | `step-20-billing-and-distribution/` | todo | | | HITL Stripe/directory |
+| 021 | `issues/021-capstone-stockroom-inventory.md` | `step-21-capstone-mcp-app/` | todo | | | HITL stranger test |
+| 022 | `issues/022-commercial-proposal.md` | `step-21-capstone-mcp-app/` | todo | | | HITL business judgment (not step-22) |
 
 ## Current
 
-- Current issue: 001
-- Next issue: 002
-- Started: 2026-12-04
+- Current: Step 00 completion and Step 01 HITL verification.
+- Next: finish Step 00 answers/tag, then connect `learn-mcp-step-01` in Claude/ChatGPT and capture `claude.png` / `chatgpt.png`, then tag `step-01-done`.
+- Do not start Step 02 until Step 01 is complete.
 
 ## Decisions & blockers
 
-- 2026-12-04 — Reuse the existing fork `furqaniq/learn-mcp`; work on `stockroom-app` because `main` mirrors the upstream course repo. App code lives in `stockroom-app/`.
-- 2026-12-04 — Backlog remapped to Stockroom for the hackathon: steps 1–20 build the sales assistant, step 21 is Stockroom Inventory, issue 22 is the commercial proposal. The old ATS tracker is archived at `docs/archive/recruiting-ats-issue-tracker.md`.
-- 2026-12-04 — Renamed the app folder, package, and Worker to `stockroom-app`; the MCP service identity is `stockroom`. The new Worker is deployed at `https://stockroom-app.furqaniq.workers.dev`; the old `recruiting-ats` Worker remains until the connector is switched.
-- 2026-12-04 — Issue 001 is HITL only at deploy/connector setup. The subagent implements and tests locally; the parent pauses for the human Cloudflare/Claude/ChatGPT steps.
-- 2026-12-04 — Each issue is implemented in its own subagent; the parent verifies, de-slops, commits, pushes, and asks before the next issue.
-- 2026-12-04 — De-slop: manual review and cleanup. No lint tooling added yet; issue 017 owns CI/evals/observability, and the anti-slop install is deferred pending a tooling choice.
-- 2026-12-04 — Claude's browser connector failed because the stateless handler rejected `Origin: https://claude.ai`. Added a narrow `allowedOriginHostnames` allowlist (`claude.ai`, `chatgpt.com`, `chat.openai.com`) and a CORS preflight regression test.
+- 2026-12-20 — Synced fork with upstream bootcamp (`e518e39`) and restored bootcamp-owned `AGENTS.md` unchanged. Added a temporary catch-up commit only for the pre-merge restore; bootcamp files are now identical to upstream.
+- 2026-12-20 — Adopted the bootcamp's strict `SUBMITTING.md` layout: each step's code lives in its own `step-NN-.../` folder with its own lockfile and `cloudflare.config.ts`, and deploys its own Worker named `learn-mcp-step-NN`. Removed the old root `stockroom-app/` folder.
+- 2026-12-20 — The bootcamp moved from Wrangler to the Cloudflare CLI (`cf` 1.2.0) with Vite plugin; Step 01 uses `cf init`, `cf build`, `cf deploy`, `cf workers types`, and `compatibilityDate` in `cloudflare.config.ts`.
+- 2026-12-20 — Step 01 tools follow the bootcamp spec: `greet` and `get_time` (not the earlier `ping`/`get_server_info`).
+- 2026-12-20 — Upgraded Node from `v24.18.1` to `v24.24.0` (LTS) via nvm, satisfying Step 00's Node 24.22.1+ requirement.
+- 2026-12-20 — `learn-mcp-step-01` deployed with `cf deploy` to `https://learn-mcp-step-01.furqaniq.workers.dev`; `tools/list` returns `greet` and `get_time`, and CORS preflight from Claude/ChatGPT origins returns 200.
+- 2026-12-20 — Old Workers (`stockroom-app`, `recruiting-ats`) still exist on the account; they are not used by the bootcamp submission and can be deleted optionally.
+- 2026-12-20 — Hackathon deadline extended upstream to **17 January 2027**.
 
 ## Session log
 
-| Date | Issue | Result | Commit | Notes |
+| Date | Step | Result | Commit | Notes |
 |---|---|---|---|---|
-| 2026-12-04 | — | done | pending | Remapped the backlog and app to Stockroom; archived the ATS tracker |
-| 2026-12-04 | 001 | blocked | pending | Live at stockroom-app.furqaniq.workers.dev; Claude verified; awaiting ChatGPT + screenshots |
+| 2026-12-20 | — | synced | pending | Merged upstream `e518e39`; restored `AGENTS.md`; synced fork `main`; upgraded Node to 24.24.0 |
+| 2026-12-20 | 00 | in progress | pending | Created `step-00-readiness-check/NOTES.md` template with tool versions; awaiting learner answers/reflection |
+| 2026-12-20 | 01 | HITL pending | pending | Rebuilt Step 01 in `step-01-hello-world/` with cf CLI; 8/8 tests pass; deployed `learn-mcp-step-01`; awaiting screenshots/notes/tag |

@@ -6,7 +6,7 @@
 
 **Milestone:** 6 — A product · **Type:** HITL · **Estimate:** 10–12 hrs
 **Labels:** `milestone-6`, `advanced`, `ui`, `dashboard`
-**App path:** `stockroom-app/`
+**App path:** `step-19-generative-ui-dashboard/`
 **Maps to:** `step-19-generative-ui-dashboard` (course step 19)
 
 ## User story

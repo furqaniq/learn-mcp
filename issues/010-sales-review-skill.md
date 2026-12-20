@@ -6,7 +6,7 @@
 
 **Milestone:** 3 — Screens and know-how · **Type:** AFK · **Estimate:** 3–4 hrs
 **Labels:** `milestone-3`, `professional`, `skills`
-**App path:** `stockroom-app/`
+**App path:** `step-10-skills-over-mcp/`
 **Maps to:** `step-10-skills-over-mcp` (course step 10)
 
 ## User story

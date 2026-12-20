@@ -6,7 +6,7 @@
 
 **Milestone:** 3 — Screens and know-how · **Type:** HITL · **Estimate:** 5–6 hrs
 **Labels:** `milestone-3`, `professional`, `ui`
-**App path:** `stockroom-app/`
+**App path:** `step-09-generative-ui-mcp-apps/`
 **Maps to:** `step-09-generative-ui-mcp-apps` (course step 09)
 
 ## User story
@@ -43,7 +43,7 @@ Every widget must also return a readable text fallback for clients without MCP A
 
 ## Verification
 
-- Manual visual check in Claude and ChatGPT (screenshots in `stockroom-app/ui/`)
+- Manual visual check in Claude and ChatGPT (screenshots in `step-09-generative-ui-mcp-apps/ui/`)
 - Create an order through the form, refresh the table, verify persistence
 - Cross-company attempt from a second user
 - `npm test` — tool validation and payload scoping

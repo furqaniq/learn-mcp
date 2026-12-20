@@ -4,7 +4,7 @@ Source of truth: [`README.md`](../README.md#your-client-stockroom) (Stockroom's 
 
 Issues 001–021 map 1:1 to `step-01`–`step-21`. Issue 022 is the hackathon commercial proposal; it does not map to `step-22`, which is exam preparation.
 
-Work happens in `stockroom-app/`. Steps 1–20 build Stockroom's sales assistant; step 21 is the Stockroom Inventory capstone. Every issue is a vertical slice: demoable on its own, with tests, and deployable at the end of the milestone.
+Work happens **inside each issue's own step folder** (`step-NN-.../`), following the bootcamp's `SUBMITTING.md`: each step has its own `package.json`, `cloudflare.config.ts`, `tsconfig.json`, `NOTES.md`, screenshots, and its own Worker named `learn-mcp-step-NN`. Each step starts from a copy of the previous step's code. Steps 1–20 build Stockroom's sales assistant; step 21 is the Stockroom Inventory capstone. Every issue is a vertical slice: demoable on its own, with tests, and deployable at the end of the milestone.
 
 | # | Issue | Step | Type | Blocked by |
 |---|---|---|---|---|
@@ -32,6 +32,9 @@ Work happens in `stockroom-app/`. Steps 1–20 build Stockroom's sales assistant
 | 022 | [Commercial Proposal](022-commercial-proposal.md) | — (not step-22) | HITL | 021 |
 
 ## Conventions
+
+- **Layout:** code, `NOTES.md`, `claude.png`, and `chatgpt.png` live in the issue's step folder; finish each step by tagging `step-NN-done` and pushing to the fork.
+- **Workers:** each step deploys its own `learn-mcp-step-NN` Worker with the Cloudflare CLI (`cf`), not Wrangler.
 
 - **AFK** — implementable and verifiable without human interaction.
 - **HITL** — needs a human for account setup, client UI verification, security review, or business judgment.

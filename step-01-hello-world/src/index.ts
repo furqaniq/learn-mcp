@@ -1,10 +1,9 @@
 import { createMcpHandler } from "agents/mcp/server";
-import { createServer } from "./server";
+import { createServer } from "./server.ts";
 
 /**
- * Created once at module scope. The handler is stateless and accepts no
- * request data, so any isolate can serve any request; its factory callback
- * builds a fresh MCP server per request.
+ * Created once at module scope. The handler holds no request data, and its
+ * factory builds a fresh MCP server for every request.
  */
 const handler = createMcpHandler(() => createServer(), {
   route: "/mcp",

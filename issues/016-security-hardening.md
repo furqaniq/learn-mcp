@@ -6,7 +6,7 @@
 
 **Milestone:** 5 — Production · **Type:** HITL · **Estimate:** 8–10 hrs
 **Labels:** `milestone-5`, `advanced`, `security`
-**App path:** `stockroom-app/`
+**App path:** `step-16-security-hardening/`
 **Maps to:** `step-16-security-hardening` (course step 16)
 
 ## User story
@@ -15,7 +15,7 @@ As a company admin, I can trust that a malicious imported product name, a stolen
 
 ## What to build
 
-Harden the server and document the reasoning in `stockroom-app/SECURITY.md`.
+Harden the server and document the reasoning in `step-16-security-hardening/SECURITY.md`.
 
 ### Threat model
 
@@ -49,7 +49,7 @@ Cover at least: tenant escape, role escalation, prompt injection through importe
 
 ## Deliverables
 
-- `stockroom-app/SECURITY.md`
+- `step-16-security-hardening/SECURITY.md`
 - Audit log migration and writer
 - Role matrix and injection fixtures
 - Security test suite
