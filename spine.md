@@ -57,7 +57,7 @@ Mode: strict bootcamp submission format (`SUBMITTING.md`)
 | Build step by step in the fork, code inside `step-NN-.../` | **Steps 01–02** — Step 02 code in `step-02-tool-design/`; Steps 03–21 todo |
 | Deploy each step to own Cloudflare as `learn-mcp-step-NN` | **Steps 01–02** — `learn-mcp-step-01` and `learn-mcp-step-02` deployed |
 | Screenshots `claude.png` / `chatgpt.png` in the step folder | **Done for Step 01**; Step 02 screenshots pending |
-| `NOTES.md` starts with live URL + reflection lines | Step 01 complete (Practice pending, ungraded); Step 02 NOTES draft pending approval |
+| `NOTES.md` starts with live URL + reflection lines | Step 01 complete; Step 02 NOTES saved (Practice pending, ungraded) |
 | Tag each finished step `step-NN-done` and push | `step-00-done` and `step-01-done` tagged and pushed; `step-02-done` pending |
 | Do not open PRs on the bootcamp repo | Complied — no PRs opened |
 | Submit fork URL via the form | **Not submitted yet** — https://forms.gle/u1m8F7UjDJxk3J9M6 |
@@ -65,9 +65,9 @@ Mode: strict bootcamp submission format (`SUBMITTING.md`)
 
 ## Current
 
-- Current: Step 02 code and deployment are done; `NOTES.md` draft, Claude/ChatGPT screenshots, and real-client eval results are pending.
-- Next: show the Step 02 `NOTES.md` draft for approval; run the 10 eval prompts in Claude and ChatGPT and capture `claude.png` / `chatgpt.png`; update `evals/tool-selection.json`; then tag `step-02-done`.
-- Active blocker: Step 02 `NOTES.md` not yet saved (awaiting learner draft approval); screenshots and client eval results pending.
+- Current: Step 02 code, deployment and `NOTES.md` are done; Claude/ChatGPT screenshots and real-client eval results are pending.
+- Next: capture `step-02-tool-design/claude.png` and `chatgpt.png` showing the right notes tool, run the 10 eval prompts and update `evals/tool-selection.json`, then tag `step-02-done`.
+- Active blocker: Step 02 screenshots and live client eval results pending.
 - Also pending: submit/update the hackathon form with Step 02 once tagged.
 
 ## Decisions & blockers
@@ -88,3 +88,4 @@ Mode: strict bootcamp submission format (`SUBMITTING.md`)
 | 2026-12-20 | — | synced | `c928a7f` | Merged upstream `e518e39`; restored `AGENTS.md`; synced fork `main`; upgraded Node to 24.24.0 |
 | 2026-12-20 | 00 | done | `2599b45` | Tool versions, 7-check answers, hours (15 min) and reflection recorded; tagged `step-00-done` |
 | 2026-12-20 | 01 | done | `f44b115` | Rebuilt Step 01 in `step-01-hello-world/` with cf CLI; 8/8 tests pass; deployed `learn-mcp-step-01`; `claude.png` + `chatgpt.png` added; NOTES complete; tagged `step-01-done` |
+| 2026-12-20 | 02 | HITL pending | `f39f9f8` | Added notes tools on KV `NOTES`, 20-note idempotent seed, bad-vs-good comparison, eval prompts; 22/22 tests; deployed `learn-mcp-step-02`; NOTES saved with 15 min; awaiting client screenshots/eval and tag |
