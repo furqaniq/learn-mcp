@@ -1,5 +1,8 @@
 # Step 00 notes: Are You Ready? Readiness Check
 
+Route: FDE Hackathon
+Hours: in class ___ · at home ___ · total ___
+
 ## Tool versions
 
 - `node --version`: `v24.24.0`
