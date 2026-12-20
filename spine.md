@@ -47,11 +47,28 @@ Mode: strict bootcamp submission format (`SUBMITTING.md`)
 | 021 | `issues/021-capstone-stockroom-inventory.md` | `step-21-capstone-mcp-app/` | todo | | | HITL stranger test |
 | 022 | `issues/022-commercial-proposal.md` | `step-21-capstone-mcp-app/` | todo | | | HITL business judgment (not step-22) |
 
+## Hackathon submission checklist (`SUBMITTING.md`)
+
+| Requirement | Status |
+|---|---|
+| Fork the repo to own GitHub account | Done — `furqaniq/learn-mcp` |
+| Fork synced with bootcamp repo (`main` matches upstream) | Done — `main` at `e518e39` |
+| Start with Step 00 readiness check | **In progress** — `step-00-readiness-check/NOTES.md` created with tool versions; 7-check answers, hours and reflection still blank; no `step-00-done` tag |
+| Build step by step in the fork, code inside `step-NN-.../` | **Step 01 only** — code in `step-01-hello-world/`; Steps 02–21 todo |
+| Deploy each step to own Cloudflare as `learn-mcp-step-NN` | **Step 01 only** — `https://learn-mcp-step-01.furqaniq.workers.dev/mcp` |
+| Screenshots `claude.png` / `chatgpt.png` in the step folder | **Missing** — both Step 01 screenshots pending; connector issue under investigation |
+| `NOTES.md` starts with live URL + reflection lines | Step 01 URL present; hours/practice/reflection placeholders still blank |
+| Tag each finished step `step-NN-done` and push | **None yet** — `step-00-done` and `step-01-done` not created |
+| Do not open PRs on the bootcamp repo | Complied — no PRs opened |
+| Submit fork URL via the form | **Not submitted yet** — https://forms.gle/u1m8F7UjDJxk3J9M6 |
+| Deadline | Sunday **17 January 2027, 11:59 PM PKT** (extended upstream) |
+
 ## Current
 
 - Current: Step 00 completion and Step 01 HITL verification.
 - Next: finish Step 00 answers/tag, then connect `learn-mcp-step-01` in Claude/ChatGPT and capture `claude.png` / `chatgpt.png`, then tag `step-01-done`.
 - Do not start Step 02 until Step 01 is complete.
+- Active blocker: client reports "MCP not responding"; live server verified healthy with `curl` (`tools/list` returns `greet` and `get_time`, CORS 200). Pending client-side connector diagnosis.
 
 ## Decisions & blockers
 
@@ -68,6 +85,6 @@ Mode: strict bootcamp submission format (`SUBMITTING.md`)
 
 | Date | Step | Result | Commit | Notes |
 |---|---|---|---|---|
-| 2026-12-20 | — | synced | pending | Merged upstream `e518e39`; restored `AGENTS.md`; synced fork `main`; upgraded Node to 24.24.0 |
-| 2026-12-20 | 00 | in progress | pending | Created `step-00-readiness-check/NOTES.md` template with tool versions; awaiting learner answers/reflection |
-| 2026-12-20 | 01 | HITL pending | pending | Rebuilt Step 01 in `step-01-hello-world/` with cf CLI; 8/8 tests pass; deployed `learn-mcp-step-01`; awaiting screenshots/notes/tag |
+| 2026-12-20 | — | synced | `c928a7f` | Merged upstream `e518e39`; restored `AGENTS.md`; synced fork `main`; upgraded Node to 24.24.0 |
+| 2026-12-20 | 00 | in progress | `2599b45` | Created `step-00-readiness-check/NOTES.md` template with tool versions; awaiting learner answers/reflection |
+| 2026-12-20 | 01 | HITL pending | `7281bae` | Rebuilt Step 01 in `step-01-hello-world/` with cf CLI; 8/8 tests pass; deployed `learn-mcp-step-01`; awaiting screenshots/notes/tag |
