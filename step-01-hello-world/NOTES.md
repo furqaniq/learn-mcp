@@ -2,7 +2,7 @@
 
 Live server: https://learn-mcp-step-01.furqaniq.workers.dev/mcp
 Route: FDE Hackathon
-Hours: in class ___ · at home ___ · total ___
+Hours: in class 0 · at home 15 min · total 15 min
 
 ## What I built and how to run it
 
@@ -43,10 +43,10 @@ Live endpoint: `https://learn-mcp-step-01.furqaniq.workers.dev/mcp`
 
 ## Practice
 
-Practice: (answer the 15 practice questions in `README.md` on your own first, then record your line here)
+Practice: to be completed by me after answering the 15 questions in `README.md` on my own
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+- What I learned: How a stateless remote MCP server works on Cloudflare Workers: one handler at module scope, a fresh `McpServer` per request, and tools described clearly for the model.
+- What was hard, and how I got past it: The project started on Wrangler with the old tools, so I synced with the current bootcamp, moved the code into `step-01-hello-world/`, switched to the `cf` CLI, and named the Worker `learn-mcp-step-01`; connecting Claude also needed the CORS allowlist and the new `/mcp` URL.
+- What I will learn next on my own: I will learn to design clearer tool schemas and descriptions so the model chooses the right tool reliably in Step 02.
