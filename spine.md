@@ -24,7 +24,7 @@ Mode: strict bootcamp submission format (`SUBMITTING.md`)
 | # | Issue file | Step folder | Status | Tests | Live URL | Notes |
 |---|---|---|---|---|---|---|
 | 00 | `step-00-readiness-check/README.md` | `step-00-readiness-check/` | in progress | n/a | n/a | Tool versions recorded (Node 24.24.0); learner answers + reflection pending; `step-00-done` tag pending |
-| 001 | `issues/001-minimal-remote-mcp-server.md` | `step-01-hello-world/` | HITL pending | 8/8 pass (2026-12-20) | `https://learn-mcp-step-01.furqaniq.workers.dev/mcp` | Worker `learn-mcp-step-01` deployed with `cf`; typecheck clean; Claude/ChatGPT screenshots, NOTES placeholders, reflections, and `step-01-done` tag pending |
+| 001 | `issues/001-minimal-remote-mcp-server.md` | `step-01-hello-world/` | HITL pending | 8/8 pass (2026-12-20) | `https://learn-mcp-step-01.furqaniq.workers.dev/mcp` | Worker `learn-mcp-step-01` deployed with `cf`; typecheck clean; `claude.png` added showing `greet`; `chatgpt.png`, NOTES placeholders, reflections, and `step-01-done` tag pending |
 | 002 | `issues/002-sales-notes-tools-kv.md` | `step-02-tool-design/` | todo | | | |
 | 003 | `issues/003-note-resource-and-prompt.md` | `step-03-resources-and-prompts/` | todo | | | |
 | 004 | `issues/004-auth-companies-roles.md` | `step-04-auth/` | todo | | | HITL |
@@ -56,7 +56,7 @@ Mode: strict bootcamp submission format (`SUBMITTING.md`)
 | Start with Step 00 readiness check | **In progress** — `step-00-readiness-check/NOTES.md` created with tool versions; 7-check answers, hours and reflection still blank; no `step-00-done` tag |
 | Build step by step in the fork, code inside `step-NN-.../` | **Step 01 only** — code in `step-01-hello-world/`; Steps 02–21 todo |
 | Deploy each step to own Cloudflare as `learn-mcp-step-NN` | **Step 01 only** — `https://learn-mcp-step-01.furqaniq.workers.dev/mcp` |
-| Screenshots `claude.png` / `chatgpt.png` in the step folder | **Missing** — both Step 01 screenshots pending; connector issue under investigation |
+| Screenshots `claude.png` / `chatgpt.png` in the step folder | **Partial** — `step-01-hello-world/claude.png` shows Claude calling `greet`; `chatgpt.png` still missing |
 | `NOTES.md` starts with live URL + reflection lines | Step 01 URL present; hours/practice/reflection placeholders still blank |
 | Tag each finished step `step-NN-done` and push | **None yet** — `step-00-done` and `step-01-done` not created |
 | Do not open PRs on the bootcamp repo | Complied — no PRs opened |
@@ -68,7 +68,7 @@ Mode: strict bootcamp submission format (`SUBMITTING.md`)
 - Current: Step 00 completion and Step 01 HITL verification.
 - Next: finish Step 00 answers/tag, then connect `learn-mcp-step-01` in Claude/ChatGPT and capture `claude.png` / `chatgpt.png`, then tag `step-01-done`.
 - Do not start Step 02 until Step 01 is complete.
-- Active blocker: client reports "MCP not responding"; live server verified healthy with `curl` (`tools/list` returns `greet` and `get_time`, CORS 200). Pending client-side connector diagnosis.
+- Active blocker: ChatGPT screenshot still missing; Step 00/Step 01 notes answers and reflections still blank, so neither `step-00-done` nor `step-01-done` can be tagged yet. Claude connector now works (screenshot shows `greet` reply).
 
 ## Decisions & blockers
 
