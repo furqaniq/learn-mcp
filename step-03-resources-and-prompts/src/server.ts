@@ -185,12 +185,18 @@ export function createServer(env: Env, notify: ServerNotify = {}): McpServer {
       list: async () => {
         const notes = await listAllNotes(env.NOTES);
         return {
-          resources: notes.map((note) => ({
-            uri: noteUri(note.id),
-            name: `${note.account} — ${excerpt(note.body)}`,
-            description: `Sales note ${note.id} for ${note.account}. Read as JSON for the full note: id, account, contact, body, tags, created_at and updated_at.`,
-            mimeType: "application/json",
-          })),
+          resources: notes.map((note) => {
+            const label = `${note.account} — ${excerpt(note.body)}`;
+            return {
+              uri: noteUri(note.id),
+              name: label,
+              // Hosts that display `title` would otherwise show the template's
+              // generic title for every note, hiding which account each is for.
+              title: label,
+              description: `Sales note ${note.id} for ${note.account}. Read as JSON for the full note: id, account, contact, body, tags, created_at and updated_at.`,
+              mimeType: "application/json",
+            };
+          }),
         };
       },
     }),

@@ -57,6 +57,7 @@ describe("resources/list", () => {
       for (const resource of resources) {
         expect(resource.mimeType).toBe("application/json");
         expect(resource.name.length).toBeGreaterThan(0);
+        expect(resource.title).toBe(resource.name);
         expect(resource.description).toMatch(/^Sales note N-\d{2} for /);
       }
 
