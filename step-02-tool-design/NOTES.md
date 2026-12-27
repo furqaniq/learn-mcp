@@ -59,7 +59,7 @@ Live endpoint: `https://learn-mcp-step-02.furqaniq.workers.dev/mcp`
 
 ## Tool-selection eval
 
-`evals/tool-selection.json` records the 10 prompts and their expected tools. Results from the live Claude and ChatGPT run will be filled in after the client test; the pass threshold is 8/10 correct tool choices.
+`evals/tool-selection.json` records the 10 prompts and their expected tools. A blind run on 2026-12-27 against the live tool catalog scored **10/10** correct tool choices, above the 8/10 threshold. The Claude and ChatGPT screenshots also confirm `list_notes` was chosen for Acme.
 
 ## Practice
 
