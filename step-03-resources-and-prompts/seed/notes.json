@@ -1,0 +1,182 @@
+[
+  {
+    "id": "N-01",
+    "account": "Acme Distributors",
+    "contact": "Ali Raza",
+    "body": "Intro call with Ali Raza at Acme Distributors. They run 14 retail supply routes and currently track orders in spreadsheets. Wants a pricing sheet for 25 seats before the Q3 renewal discussion. Follow up next Tuesday.",
+    "tags": ["discovery", "pricing"],
+    "created_at": "2026-10-02T09:15:00.000Z",
+    "updated_at": "2026-10-02T09:15:00.000Z"
+  },
+  {
+    "id": "N-02",
+    "account": "Karachi Foods",
+    "contact": "Sana Malik",
+    "body": "Demo for Sana Malik's operations team at Karachi Foods. Showed the sales dashboard and reorder alerts. Sana asked how notes sync across field reps; promised a follow-up walkthrough with their warehouse supervisor.",
+    "tags": ["follow-up", "demo"],
+    "created_at": "2026-10-05T11:30:00.000Z",
+    "updated_at": "2026-10-05T11:30:00.000Z"
+  },
+  {
+    "id": "N-03",
+    "account": "Gulf Hardware",
+    "contact": "Bilal Ahmed",
+    "body": "Kickoff onboarding call with Bilal Ahmed at Gulf Hardware. Their three branch managers need training on account notes and order approvals. Send the onboarding checklist and schedule a workshop for the week of 19 October.",
+    "tags": ["onboarding", "training"],
+    "created_at": "2026-10-08T14:00:00.000Z",
+    "updated_at": "2026-10-08T14:00:00.000Z"
+  },
+  {
+    "id": "N-04",
+    "account": "Lahore Textiles",
+    "contact": "Ayesha Khan",
+    "body": "Q3 renewal call with Ayesha Khan. Lahore Textiles wants to renew for 12 months if pricing stays flat and onboarding for the new warehouse team is included. Asked for a revised contract with the Q3 renewal quote by 20 October. Follow up after their board meeting.",
+    "tags": ["q3-renewal", "pricing"],
+    "created_at": "2026-10-12T08:45:00.000Z",
+    "updated_at": "2026-10-12T08:45:00.000Z"
+  },
+  {
+    "id": "N-05",
+    "account": "Medina Pharma",
+    "contact": "Usman Tariq",
+    "body": "Usman Tariq at Medina Pharma asked about audit logs and data retention for regulated sales records. Need to send the security overview and confirm the retention settings. Follow up on Friday after their compliance review.",
+    "tags": ["compliance", "follow-up"],
+    "created_at": "2026-10-15T10:20:00.000Z",
+    "updated_at": "2026-10-15T10:20:00.000Z"
+  },
+  {
+    "id": "N-06",
+    "account": "Acme Distributors",
+    "contact": "Fatima Noor",
+    "body": "Met Fatima Noor, Acme's finance lead. She is comparing our Q3 renewal pricing with the current spreadsheet process. Main concern is per-seat cost for 25 users; asked for a two-year price lock. Send updated quote with annual billing.",
+    "tags": ["q3-renewal", "pricing"],
+    "created_at": "2026-10-18T13:10:00.000Z",
+    "updated_at": "2026-10-18T13:10:00.000Z"
+  },
+  {
+    "id": "N-07",
+    "account": "Karachi Foods",
+    "contact": "Sana Malik",
+    "body": "Q3 renewal pricing call with Sana Malik at Karachi Foods. She accepted the 20-seat plan in principle and asked for the Q3 renewal order form with a 10% discount for paying annually. Follow up Monday to confirm signature.",
+    "tags": ["q3-renewal", "pricing", "follow-up"],
+    "created_at": "2026-10-21T09:05:00.000Z",
+    "updated_at": "2026-10-21T09:05:00.000Z"
+  },
+  {
+    "id": "N-08",
+    "account": "Gulf Hardware",
+    "contact": "Bilal Ahmed",
+    "body": "Bilal Ahmed reported that two Gulf Hardware reps could not see a note created on a tablet. Explained that Workers KV is eventually consistent and that the note appears within a minute. Escalated to support as a training issue; no data loss.",
+    "tags": ["support", "escalation"],
+    "created_at": "2026-10-24T16:40:00.000Z",
+    "updated_at": "2026-10-24T16:40:00.000Z"
+  },
+  {
+    "id": "N-09",
+    "account": "Lahore Textiles",
+    "contact": "Hamza Sheikh",
+    "body": "Call with Hamza Sheikh, Lahore Textiles' COO. He confirmed budget for the Q3 renewal and will sign the 12-month contract after a final pricing review. Wants a short summary of usage limits and support response times before signing.",
+    "tags": ["q3-renewal", "decision-maker"],
+    "created_at": "2026-10-27T12:00:00.000Z",
+    "updated_at": "2026-10-27T12:00:00.000Z"
+  },
+  {
+    "id": "N-10",
+    "account": "Medina Pharma",
+    "contact": "Zainab Iqbal",
+    "body": "Second demo for Zainab Iqbal at Medina Pharma. Team liked the account notes and follow-up reminders. Zainab asked for pricing for 15 seats plus a pilot for the Karachi distribution team. Send proposal by 6 November.",
+    "tags": ["demo", "pricing"],
+    "created_at": "2026-10-30T15:25:00.000Z",
+    "updated_at": "2026-10-30T15:25:00.000Z"
+  },
+  {
+    "id": "N-11",
+    "account": "Acme Distributors",
+    "contact": "Ali Raza",
+    "body": "Follow-up with Ali Raza on Acme's Q3 renewal. Ali is ready to move ahead with 25 seats but wants onboarding for two new sales coordinators included. Follow up with the final renewal agreement and a training date.",
+    "tags": ["follow-up", "q3-renewal"],
+    "created_at": "2026-11-03T10:15:00.000Z",
+    "updated_at": "2026-11-03T10:15:00.000Z"
+  },
+  {
+    "id": "N-12",
+    "account": "Karachi Foods",
+    "contact": "Sana Malik",
+    "body": "Outdated draft of the Q3 renewal pricing summary for Karachi Foods. Sana Malik confirmed the 20-seat plan in N-07, so this draft is superseded and can be deleted.",
+    "tags": ["q3-renewal", "pricing", "draft"],
+    "created_at": "2026-11-05T08:30:00.000Z",
+    "updated_at": "2026-11-05T08:30:00.000Z"
+  },
+  {
+    "id": "N-13",
+    "account": "Gulf Hardware",
+    "contact": "Bilal Ahmed",
+    "body": "Bilal Ahmed asked for pricing on 10 additional seats for Gulf Hardware's new Dammam branch. He will confirm the branch manager list by Thursday. Follow up with a revised quote and onboarding plan for the new branch.",
+    "tags": ["follow-up", "pricing"],
+    "created_at": "2026-11-08T11:45:00.000Z",
+    "updated_at": "2026-11-08T11:45:00.000Z"
+  },
+  {
+    "id": "N-14",
+    "account": "Lahore Textiles",
+    "contact": "Ayesha Khan",
+    "body": "Ayesha Khan asked for the final Q3 renewal contract to include the training session for two warehouse leads. Sent revised contract with pricing unchanged. Follow up for signature before 25 November so the renewal starts on time.",
+    "tags": ["follow-up", "contract"],
+    "created_at": "2026-11-11T14:30:00.000Z",
+    "updated_at": "2026-11-11T14:30:00.000Z"
+  },
+  {
+    "id": "N-15",
+    "account": "Medina Pharma",
+    "contact": "Usman Tariq",
+    "body": "Q3 renewal conversation with Usman Tariq. Medina Pharma wants to renew 15 seats and add five seats for field reps, with pricing fixed through the next quarter. Send the updated renewal order and confirm the compliance addendum is attached.",
+    "tags": ["q3-renewal", "pricing", "contract"],
+    "created_at": "2026-11-14T09:50:00.000Z",
+    "updated_at": "2026-11-14T09:50:00.000Z"
+  },
+  {
+    "id": "N-16",
+    "account": "Acme Distributors",
+    "contact": "Fatima Noor",
+    "body": "Fatima Noor confirmed Acme's 25-seat Q3 renewal at the annual price. Legal is reviewing the two-year term. Follow up Thursday for signature; onboarding for the two new coordinators is scheduled for 1 December.",
+    "tags": ["pricing", "contract"],
+    "created_at": "2026-11-17T13:35:00.000Z",
+    "updated_at": "2026-11-17T13:35:00.000Z"
+  },
+  {
+    "id": "N-17",
+    "account": "Karachi Foods",
+    "contact": "Sana Malik",
+    "body": "Signed Q3 renewal order for Karachi Foods received from Sana Malik: 20 seats, annual billing, 10% discount applied. Follow up with the onboarding dates for the warehouse team and confirm the invoice address.",
+    "tags": ["q3-renewal", "contract", "follow-up"],
+    "created_at": "2026-11-20T10:05:00.000Z",
+    "updated_at": "2026-11-20T10:05:00.000Z"
+  },
+  {
+    "id": "N-18",
+    "account": "Gulf Hardware",
+    "contact": "Bilal Ahmed",
+    "body": "Q3 renewal check-in with Bilal Ahmed. Gulf Hardware is adding the Dammam branch and wants a combined renewal for 10 existing seats plus 10 new seats. Asked for bundle pricing by 1 December. Follow up with the proposal.",
+    "tags": ["q3-renewal", "pricing"],
+    "created_at": "2026-11-24T15:20:00.000Z",
+    "updated_at": "2026-11-24T15:20:00.000Z"
+  },
+  {
+    "id": "N-19",
+    "account": "Acme Distributors",
+    "contact": "Ali Raza",
+    "body": "Training invite sent to Ali Raza for Acme's two new sales coordinators. He asked for a short guide on creating notes and tagging follow-ups. Follow up after the 1 December session to check attendance.",
+    "tags": ["follow-up", "training"],
+    "created_at": "2026-11-27T12:10:00.000Z",
+    "updated_at": "2026-11-27T12:10:00.000Z"
+  },
+  {
+    "id": "N-20",
+    "account": "Lahore Textiles",
+    "contact": "Hamza Sheikh",
+    "body": "Hamza Sheikh confirmed Lahore Textiles' Q3 renewal is signed and the training date is set for 8 December. Follow up after training to review adoption and ask for a referral to their sister company.",
+    "tags": ["q3-renewal", "follow-up"],
+    "created_at": "2026-12-01T09:25:00.000Z",
+    "updated_at": "2026-12-01T09:25:00.000Z"
+  }
+]
