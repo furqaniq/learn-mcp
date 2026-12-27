@@ -5,14 +5,14 @@
   "min_correct": 8,
   "total_prompts": 10,
   "recorded_at": "2026-12-20",
-  "status": "pending_real_client_run",
+  "status": "partially_recorded",
   "method": "Manual review pending Claude/ChatGPT run. Expected tools and arguments were checked against the local test suite and the live /mcp endpoint for schema and execution only; no Claude or ChatGPT client run has been recorded yet.",
   "how_to_record": "Run each prompt in Claude and ChatGPT with the deployed server connected. Fill in actual_tool, actual_arguments and correct (true/false) for each prompt, then update summary.correct, summary.passed and status. A prompt is correct when actual_tool equals expected_tool; expected_arguments are the key arguments the call should carry, with acceptable variations noted per prompt.",
   "summary": {
-    "correct": null,
+    "correct": 1,
     "total": 10,
     "passed": null,
-    "note": "Actual client results are pending. null means not yet run, not a pass or fail."
+    "note": "1 of 10 verified from screenshots; remaining prompt results pending."
   },
   "prompts": [
     {
@@ -23,10 +23,12 @@
         "account": "Acme"
       },
       "argument_notes": "account should be 'Acme' (or 'Acme Distributors'); limit may be omitted or set.",
-      "actual_tool": null,
-      "actual_arguments": null,
-      "correct": null,
-      "notes": "Pending real Claude/ChatGPT run."
+      "actual_tool": "list_notes",
+      "actual_arguments": {
+        "account": "Acme"
+      },
+      "correct": true,
+      "notes": "Verified in both Claude and ChatGPT screenshots: both called list_notes for Acme and returned the 5 seeded Acme notes."
     },
     {
       "id": "P02",
@@ -140,7 +142,7 @@
     },
     {
       "id": "P10",
-      "prompt": "Remove note N-19 — the training invite was cancelled",
+      "prompt": "Remove note N-19 \u2014 the training invite was cancelled",
       "expected_tool": "delete_note",
       "expected_arguments": {
         "id": "N-19"
