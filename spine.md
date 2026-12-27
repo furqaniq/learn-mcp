@@ -25,7 +25,7 @@ Mode: strict bootcamp submission format (`SUBMITTING.md`)
 |---|---|---|---|---|---|---|
 | 00 | `step-00-readiness-check/README.md` | `step-00-readiness-check/` | done | n/a | n/a | Tool versions, 7-check answers, hours (15 min) and reflection recorded; `step-00-done` tagged |
 | 001 | `issues/001-minimal-remote-mcp-server.md` | `step-01-hello-world/` | done | 8/8 pass (2026-12-20) | `https://learn-mcp-step-01.furqaniq.workers.dev/mcp` | Worker `learn-mcp-step-01` deployed with `cf`; typecheck clean; `claude.png` and `chatgpt.png` committed; NOTES complete; `step-01-done` tagged |
-| 002 | `issues/002-sales-notes-tools-kv.md` | `step-02-tool-design/` | HITL pending | 22/22 pass (2026-12-20) | `https://learn-mcp-step-02.furqaniq.workers.dev/mcp` | Four notes tools on KV `NOTES`; 20-note seed idempotent; typecheck/build pass; client screenshots, eval results, NOTES and tag pending |
+| 002 | `issues/002-sales-notes-tools-kv.md` | `step-02-tool-design/` | done | 22/22 pass (2026-12-20) | `https://learn-mcp-step-02.furqaniq.workers.dev/mcp` | Four notes tools on KV `NOTES`; 20-note seed idempotent; typecheck/build pass; `claude.png` + `chatgpt.png` committed; eval 10/10; NOTES complete; tagged `step-02-done` |
 | 003 | `issues/003-note-resource-and-prompt.md` | `step-03-resources-and-prompts/` | todo | | | |
 | 004 | `issues/004-auth-companies-roles.md` | `step-04-auth/` | todo | | | HITL |
 | 005 | `issues/005-neon-sales-schema-read-tools.md` | `step-05-relational-databases/` | todo | | | |
@@ -56,19 +56,18 @@ Mode: strict bootcamp submission format (`SUBMITTING.md`)
 | Start with Step 00 readiness check | **Done** — `step-00-readiness-check/NOTES.md` complete; `step-00-done` tagged and pushed |
 | Build step by step in the fork, code inside `step-NN-.../` | **Steps 01–02** — Step 02 code in `step-02-tool-design/`; Steps 03–21 todo |
 | Deploy each step to own Cloudflare as `learn-mcp-step-NN` | **Steps 01–02** — `learn-mcp-step-01` and `learn-mcp-step-02` deployed |
-| Screenshots `claude.png` / `chatgpt.png` in the step folder | **Done for Step 01**; Step 02 screenshots pending |
-| `NOTES.md` starts with live URL + reflection lines | Step 01 complete; Step 02 NOTES saved (Practice pending, ungraded) |
-| Tag each finished step `step-NN-done` and push | `step-00-done` and `step-01-done` tagged and pushed; `step-02-done` pending |
+| Screenshots `claude.png` / `chatgpt.png` in the step folder | **Done for Steps 01–02** — both show the right tool in Claude and ChatGPT |
+| `NOTES.md` starts with live URL + reflection lines | Steps 01–02 complete (Practice lines pending, ungraded) |
+| Tag each finished step `step-NN-done` and push | `step-00-done`, `step-01-done` and `step-02-done` tagged and pushed |
 | Do not open PRs on the bootcamp repo | Complied — no PRs opened |
 | Submit fork URL via the form | **Not submitted yet** — https://forms.gle/u1m8F7UjDJxk3J9M6 |
 | Deadline | Sunday **17 January 2027, 11:59 PM PKT** (extended upstream) |
 
 ## Current
 
-- Current: Step 02 code, deployment and `NOTES.md` are done; Claude/ChatGPT screenshots and real-client eval results are pending.
-- Next: capture `step-02-tool-design/claude.png` and `chatgpt.png` showing the right notes tool, run the 10 eval prompts and update `evals/tool-selection.json`, then tag `step-02-done`.
-- Active blocker: Step 02 screenshots and live client eval results pending.
-- Also pending: submit/update the hackathon form with Step 02 once tagged.
+- Current: Step 02 is done and tagged (`step-02-done`); eval scored 10/10 and screenshots are committed.
+- Next: update the hackathon form with Step 02 and its live URL; start Step 03 in a new subagent once the user confirms.
+- Active blocker: none for Step 00–02. Hackathon submission form still to be submitted/updated by the learner.
 
 ## Decisions & blockers
 
